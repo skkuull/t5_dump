@@ -1,0 +1,66 @@
+0,offensive,player used offensive language
+1,offensive_emblem,player has an offensive emblem
+2,cheater,player cheated
+3,booster,player is suspected of boosting
+4,failed_stats_xuid_receiver, this person has received stats from another person
+5,failed_stats_xuid_giver, this person has given stats to another person
+6,failed_pre_scrub, leaderboard entry failed leaderboard pre scrubbing
+7,non_super_user_wadefps_use,a non super user has enabled the cg_wadefps dvar
+8,excellence,a fastfile failed the authentication checks
+9,super_offensive,player used offensive language. reported by super user
+10,super_offensive_emblem,player has an offensive emblem. reported by super user
+11,super_cheater,player cheated. reported by super user
+12,super_booster,player is suspected of boosting. reported by super user
+13,user_report_count,The number of times the user reported a user
+14,post_lb_scrubber,The post scrubber has deleted a leaderboard entry for failing the scrubber rules
+15,zombie_offensive,player used offensive language in zombies
+16,zombie_cheater,player cheated in zombies
+17,zombie_user_report_count,The number of times the user reported a user in zombies
+18,supershot,when player gets two headshots at once
+19,bLobbyCl,bLobbyCl
+20,bLobbySrv,bLobbySrv
+21,scriptCl,scriptCl
+22,scriptSrv,scriptSrv
+23,failed_pre_scrub_zombies, zombie leaderboard entry failed leaderboard pre scrubbing
+24,scriptCl,scriptCl_sp
+25,scriptSrv,scriptSrv_sp
+26,BadGamerTag,BadGamerTag
+27,StatsResetVersion,StatsResetVersion
+28,StatsResetBasic,StatsResetBasic
+29,StatsResetDDL,StatsResetDDL
+30,StatsRestore,StatsRestore
+31,HackCL,HackCL
+32,HackSrv,HackSrv
+33,HackClantag,HackClanTag
+34,HackProfile,HackProfile
+35,ViewFileshare,ViewFileshare
+36,ViewOwnFileshare,ViewOwnFileshare
+37,ViewMatch,ViewMatch
+38,ViewOwnMatch,ViewOwnMatch
+39,ViewCommunity,ViewCommunity
+40,ViewCombatRecord,ViewCombatRecord
+41,ViewStore,ViewStore
+42,LobbyMigrationFailCannotHost,LobbyMigrationFailCannotHost
+43,LobbyMigrationFailTimeout,LobbyMigrationFailTimeout
+44,LobbyMigrationFailTooFewAgree,LobbyMigrationFailTooFewAgree
+45,LobbyMigrationFailCannotChooseHost,LobbyMigrationFailCannotChooseHost
+46,LobbyMigrationFailCannotConnectNewHost,LobbyMigrationFailCannotConnectNewHost
+47,GameMigrationFailNoGoodHost,GameMigrationFailNoGoodHost
+48,GameMigrationFailTooManyMigrations,GameMigrationFailTooManyMigrations
+49,GameMigrationFailTooFewPlayers,GameMigrationFailTooFewPlayers
+50,GameMigrationSuccessAllResponded,GameMigrationSuccessAllResponded
+51,GameMigrationSuccessTimeout,GameMigrationSuccessTimeout
+52,LobbyMigrationSuccess,LobbyMigrationSuccess
+53,NAT_TRAV_FAILURE_STAGE1,NAT_TRAV_FAILURE_STAGE1
+54,NAT_TRAV_FAILURE_STAGE2,NAT_TRAV_FAILURE_STAGE2
+55,NAT_TRAV_FAILURE_STAGE3,NAT_TRAV_FAILURE_STAGE3
+56,NAT_TRAV_SUCCESS_STAGE1,NAT_TRAV_SUCCESS_STAGE1
+57,NAT_TRAV_SUCCESS_STAGE2,NAT_TRAV_SUCCESS_STAGE2
+58,NAT_TRAV_SUCCESS_STAGE3,NAT_TRAV_SUCCESS_STAGE3
+59,IGS_DOWNLOAD_COUNT,IGS_DOWNLOAD_COUNT
+60,DemoUploadFailure,DemoUploadFailure
+61,TheatrePartyCount,Number of times demos are watched in a party of more than 1 player
+62,IGS_DOWNLOAD_MSPOINTS,IGS_DOWNLOAD_MSPOINTS
+63,IGS_DOWNLOAD_USD,IGS_DOWNLOAD_USD
+64,IGS_DOWNLOAD_EURO,IGS_DOWNLOAD_EURO
+65,IGS_DOWNLOAD_POUNDS,IGS_DOWNLOAD_POUNDS

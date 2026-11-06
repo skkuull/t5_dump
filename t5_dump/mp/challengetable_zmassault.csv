@@ -1,0 +1,16 @@
+a0,b1,c2,d3,e4,f5,g6,h7,i8,j9,k10,l11,m12,n13,o14,p15,q16
+1,1,ch_zm_p_m14,ch_zm_p_m14,500,0,3,ch_zm_p_m14_1,CH_ZM_P_M14_NAME_1,CH_ZM_P_M14_DESC_1,2500,,,,,1,ch_zm_p_m14_1
+2,,,ch_zm_p_m14,1000,500,3,ch_zm_p_m14_2,CH_ZM_P_M14_NAME_2,CH_ZM_P_M14_DESC_2,500,,,,,1,ch_zm_p_m14_1
+3,,,ch_zm_p_m14,2000,1000,3,ch_zm_p_m14_3,CH_ZM_P_M14_NAME_3,CH_ZM_P_M14_DESC_3,1000,,,,,1,ch_zm_p_m14_1
+4,2,ch_zm_p_m16,ch_zm_p_m16,500,0,3,ch_zm_p_m16_1,CH_ZM_P_M16_NAME_1,CH_ZM_P_M16_DESC_1,2500,,,,,1,ch_zm_p_m16_1
+5,,,ch_zm_p_m16,1000,500,3,ch_zm_p_m16_2,CH_ZM_P_M16_NAME_2,CH_ZM_P_M16_DESC_2,500,,,,,1,ch_zm_p_m16_1
+6,,,ch_zm_p_m16,2000,1000,3,ch_zm_p_m16_3,CH_ZM_P_M16_NAME_3,CH_ZM_P_M16_DESC_3,1000,,,,,1,ch_zm_p_m16_1
+7,3,ch_zm_p_m16,ch_zm_p_m16,500,0,3,ch_zm_p_m16_gl_1,CH_ZM_P_M16GL_NAME_1,CH_ZM_P_M16GL_DESC_1,2500,,,,,1,ch_zm_p_m16_gl_1
+8,,,ch_zm_p_m16,1000,500,3,ch_zm_p_m16_gl_2,CH_ZM_P_M16GL_NAME_2,CH_ZM_P_M16GL_DESC_2,500,,,,,1,ch_zm_p_m16_gl_1
+9,,,ch_zm_p_m16,2000,1000,3,ch_zm_p_m16_gl_3,CH_ZM_P_M16GL_NAME_3,CH_ZM_P_M16GL_DESC_3,1000,,,,,1,ch_zm_p_m16_gl_1
+10,4,ch_zm_p_ak47,ch_zm_p_ak47,500,0,3,ch_zm_p_ak47_1,CH_ZM_P_AK47_NAME_1,CH_ZM_P_AK47_DESC_1,2500,,,,,1,ch_zm_p_ak47_1
+11,,,ch_zm_p_ak47,1000,500,3,ch_zm_p_ak47_2,CH_ZM_P_AK47_NAME_2,CH_ZM_P_AK47_DESC_2,500,,,,,1,ch_zm_p_ak47_1
+12,,,ch_zm_p_ak47,2000,1000,3,ch_zm_p_ak47_3,CH_ZM_P_AK47_NAME_3,CH_ZM_P_AK47_DESC_3,1000,,,,,1,ch_zm_p_ak47_1
+13,5,ch_zm_p_ak47_mk,ch_zm_p_ak47_mk,500,0,3,ch_zm_p_ak47_mk_1,CH_ZM_P_AK47MK_NAME_1,CH_ZM_P_AK47MK_DESC_1,2500,,,,,1,ch_zm_p_ak47_mk_1
+14,,,ch_zm_p_ak47_mk,1000,500,3,ch_zm_p_ak47_mk_2,CH_ZM_P_AK47MK_NAME_2,CH_ZM_P_AK47MK_DESC_2,500,,,,,1,ch_zm_p_ak47_mk_1
+15,,,ch_zm_p_ak47_mk,2000,1000,3,ch_zm_p_ak47_mk_3,CH_ZM_P_AK47MK_NAME_3,CH_ZM_P_AK47MK_DESC_3,1000,,,,,1,ch_zm_p_ak47_mk_1

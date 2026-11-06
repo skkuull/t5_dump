@@ -1,0 +1,863 @@
+2,cod-sp
+3,32
+13,-41 444 356
+14,actionSlotsHide
+15,ammoCounterHide
+16,arcademode
+17,bg_forceExplosiveBullets
+18,bg_vsmode_hud
+19,blackopsmode
+20,bulletrange
+21,cg_drawOverheadNames
+22,com_timescale
+23,compass
+24,dynEnt_damageRadiusScale
+25,enable_global_wind
+26,enable_grass_wind
+27,fs_game
+28,fs_usermapdir
+29,fxfrustumCutoff
+30,g_ScoresColor_Allies
+31,g_ScoresColor_Axis
+32,g_ScoresColor_EnemyTeam
+33,g_ScoresColor_Free
+34,g_ScoresColor_MyTeam
+35,g_ScoresColor_Spectator
+36,g_synchronousClients
+37,g_TeamColor_Allies
+38,g_TeamColor_Axis
+39,g_TeamColor_EnemyTeam
+40,g_TeamColor_EnemyTeamAlt
+41,g_TeamColor_Free
+42,g_TeamColor_MyTeam
+43,g_TeamColor_MyTeamAlt
+44,g_TeamColor_Spectator
+45,g_TeamName_Allies
+46,g_TeamName_Axis
+47,jump_height
+48,jump_ladderPushVel
+49,jump_slowdownEnable
+50,jump_spreadAdd
+51,jump_stepSize
+52,penetrationCount
+53,penetrationCount_allies
+54,penetrationCount_axis
+55,player_dmgtimer_flinchTime
+56,player_dmgtimer_maxTime
+57,player_dmgtimer_minScale
+58,player_dmgtimer_stumbleTime
+59,player_dmgtimer_timePerPoint
+60,r_lightGridContrast
+61,r_lightGridEnableTweaks
+62,r_lightGridIntensity
+63,r_watersim_enabled
+64,spmode
+65,sv_clientSideBullets
+66,sv_clientSideVehicles
+67,sv_NoShapshotWarnings
+68,sv_pure
+69,sv_SnapshotManLaw
+70,sv_voice
+71,sv_voiceQuality
+72,timescale
+73,tree_bend
+74,tree_frequency
+75,tree_random
+76,wind_debug_display
+77,wind_global_hi_altitude
+78,wind_global_low_altitude
+79,wind_global_low_strength_percent
+80,wind_global_vector
+81,wind_grass_gust_distance
+82,wind_grass_gust_radius
+83,wind_grass_gust_speed
+84,wind_grass_gust_strength
+85,wind_grass_gustinterval
+86,wind_grass_scale
+87,wind_grass_tension
+88,wind_leaf_scale
+89,wind_local_amplitude
+90,wind_local_frequency
+91,wind_local_gust_radius
+92,wind_local_gust_strength
+93,wind_local_vector
+164,0
+165,0
+166,0
+167,0
+168,0
+169,0
+170,8192
+171,1
+172,1
+173,1
+174,1
+175,1
+176,1
+179,1000
+180,0.0901961 0.458824 0.0705882 1
+181,0.690196 0.0705882 0.0509804 1
+182,0.690196 0.0705882 0.0509804 1
+183,0.760784 0.780392 0.101961 1
+184,0.25098 0.721569 0.25098 1
+185,0.25098 0.25098 0.25098 1
+186,0
+187,0.6 0.639216 0.690196 1
+188,0.65098 0.568627 0.411765 1
+189,1 0.313726 0.34902 1
+190,1 0.501961 0 1
+191,0.74902 0.25098 0.25098 1
+192,0.4 0.701961 0.4 1
+193,0.34902 1 1 1
+194,0.25098 0.25098 0.25098 1
+195,GAME_ALLIES
+196,GAME_AXIS
+197,39
+198,128
+199,0
+200,64
+201,18
+202,2
+203,0
+204,0
+205,500
+206,750
+207,0
+208,500
+209,100
+210,0.2
+211,1
+212,1.7
+213,1
+214,0
+215,1
+216,1
+217,0
+218,0
+219,1
+220,1
+221,3
+222,1
+223,1
+224,2
+225,0.1
+226,0
+227,0
+228,0
+229,1
+230,1 0 0
+231,2000
+232,400
+233,1
+234,0.5
+235,250
+236,10000
+237,0.001
+238,176
+239,1 1 1 0
+240,6 6 6
+241,1000
+242,0.8
+243,0 1 0 0
+386,ZOMBIE_CLAYMORE_PURCHASE
+387,ZOMBIE_WEAPON_PM631000
+388,ZOMBIE_WEAPON_MPL1000
+389,ZOMBIE_WEAPON_STICKY_GRENADE250
+390,ZOMBIE_WEAPON_M161200
+391,ZOMBIE_WEAPON_ROTTWEIL72500
+392,ZOMBIE_WEAPON_AK74U1200
+393,ZOMBIE_WEAPON_M14500
+394,ZOMBIE_WEAPON_MP401000
+395,ZOMBIE_WEAPON_ITHACA1500
+396,ZOMBIE_WEAPON_MP5K1000
+397,ZOMBIE_RANDOM_WEAPON_950
+398,ZOMBIE_BUTTON_BUY_OPEN_DOOR_1000
+399,ZOMBIE_BUTTON_BUY_OPEN_DOOR_750
+400,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1000
+401,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_750
+402,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1250
+403,ZOMBIE_NEED_POWER
+404,ZOMBIE_WEAPON_SICKLE_BUY3000
+405,ZOMBIE_ELECTRIC_SWITCH
+406,ZOMBIE_COAST_ZIPLINE_NO_ACCESS
+483,ZOMBIE_WEAPONCOSTAMMO
+484,ZOMBIE_ROUND
+485,SCRIPT_PLUS
+486,ZOMBIE_GAME_OVER
+487,ZOMBIE_SURVIVED_ROUND
+488,ZOMBIE_SURVIVED_ROUNDS
+489,ZOMBIE_EXTRA_LIFE
+490,ZOMBIE_UNDEFINED
+491,ZOMBIE_RANDOM_WEAPON_950
+492,ZOMBIE_BUTTON_BUY_BACK_BARRIER_10
+493,ZOMBIE_BUTTON_BUY_BACK_BARRIER_20
+494,ZOMBIE_BUTTON_BUY_BACK_BARRIER_50
+495,ZOMBIE_BUTTON_BUY_BACK_BARRIER_100
+496,ZOMBIE_BUTTON_REWARD_BARRIER
+497,ZOMBIE_BUTTON_REWARD_BARRIER_10
+498,ZOMBIE_BUTTON_REWARD_BARRIER_20
+499,ZOMBIE_BUTTON_REWARD_BARRIER_30
+500,ZOMBIE_BUTTON_REWARD_BARRIER_40
+501,ZOMBIE_BUTTON_REWARD_BARRIER_50
+502,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_100
+503,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_200
+504,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_250
+505,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_500
+506,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_750
+507,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1000
+508,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1250
+509,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1500
+510,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1750
+511,ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_2000
+512,ZOMBIE_BUTTON_BUY_OPEN_DOOR_100
+513,ZOMBIE_BUTTON_BUY_OPEN_DOOR_200
+514,ZOMBIE_BUTTON_BUY_OPEN_DOOR_250
+515,ZOMBIE_BUTTON_BUY_OPEN_DOOR_500
+516,ZOMBIE_BUTTON_BUY_OPEN_DOOR_750
+517,ZOMBIE_BUTTON_BUY_OPEN_DOOR_1000
+518,ZOMBIE_BUTTON_BUY_OPEN_DOOR_1250
+519,ZOMBIE_BUTTON_BUY_OPEN_DOOR_1500
+520,ZOMBIE_BUTTON_BUY_OPEN_DOOR_1750
+521,ZOMBIE_BUTTON_BUY_OPEN_DOOR_2000
+522,ZOMBIE_BUTTON_BUY_OPEN_AREA_100
+523,ZOMBIE_BUTTON_BUY_OPEN_AREA_200
+524,ZOMBIE_BUTTON_BUY_OPEN_AREA_250
+525,ZOMBIE_BUTTON_BUY_OPEN_AREA_500
+526,ZOMBIE_BUTTON_BUY_OPEN_AREA_750
+527,ZOMBIE_BUTTON_BUY_OPEN_AREA_1000
+528,ZOMBIE_BUTTON_BUY_OPEN_AREA_1250
+529,ZOMBIE_BUTTON_BUY_OPEN_AREA_1500
+530,ZOMBIE_BUTTON_BUY_OPEN_AREA_1750
+531,ZOMBIE_BUTTON_BUY_OPEN_AREA_2000
+532,ZOMBIE_FIRE_SALE_COST
+533,GAME_GET_TO_COVER
+534,SCRIPT_GRENADE_DEATH
+535,SCRIPT_GRENADE_SUICIDE_LINE1
+536,SCRIPT_GRENADE_SUICIDE_LINE2
+537,SCRIPT_EXPLODING_VEHICLE_DEATH
+538,SCRIPT_EXPLODING_BARREL_DEATH
+539,STARTS_AVAILABLE_STARTS
+540,STARTS_CANCEL
+541,STARTS_DEFAULT
+542,SCRIPT_PLATFORM_CHEAT_USETOSLOWMO
+543,GAME_BUTTON_TO_REVIVE_PLAYER
+544,GAME_PLAYER_NEEDS_TO_BE_REVIVED
+545,GAME_PLAYER_IS_REVIVING_YOU
+546,GAME_REVIVING
+547,GAME_HOST_ENDED_GAME
+548,ZOMBIE_WEAPON_M1911
+549,ZOMBIE_WEAPON_PYTHON
+550,ZOMBIE_WEAPON_CZ75
+551,ZOMBIE_WEAPON_AK74U
+552,ZOMBIE_WEAPON_MP5K
+553,ZOMBIE_WEAPON_MP40
+554,ZOMBIE_WEAPON_MPL
+555,ZOMBIE_WEAPON_PM63
+556,ZOMBIE_WEAPON_SPECTRE
+557,ZOMBIE_WEAPON_CZ75DW
+558,ZOMBIE_WEAPON_ITHACA
+559,ZOMBIE_WEAPON_SPAS
+560,ZOMBIE_WEAPON_ROTTWEIL72
+561,ZOMBIE_WEAPON_HS10
+562,ZOMBIE_WEAPON_M14
+563,ZOMBIE_WEAPON_M16
+564,ZOMBIE_WEAPON_G11
+565,ZOMBIE_WEAPON_FAMAS
+566,ZOMBIE_WEAPON_AUG
+567,ZOMBIE_WEAPON_GALIL
+568,ZOMBIE_WEAPON_COMMANDO
+569,ZOMBIE_WEAPON_FNFAL
+570,ZOMBIE_WEAPON_DRAGUNOV
+571,ZOMBIE_WEAPON_L96A1
+572,ZOMBIE_WEAPON_RPK
+573,ZOMBIE_WEAPON_HK21
+574,ZOMBIE_WEAPON_FRAG_GRENADE
+575,ZOMBIE_WEAPON_STICKY_GRENADE
+576,ZOMBIE_WEAPON_CLAYMORE
+577,ZOMBIE_WEAPON_M72_LAW
+578,ZOMBIE_WEAPON_CHINA_LAKE
+579,ZOMBIE_WEAPON_RAYGUN
+580,ZOMBIE_WEAPON_CROSSBOW_EXPOLOSIVE
+581,ZOMBIE_WEAPON_KNIFE_BALLISTIC
+582,ZOMBIE_WEAPON_NESTING_DOLLS
+583,ZOMBIE_WEAPON_HUMANGUN
+584,ZOMBIE_WEAPON_SNIPER_EXPLOSIVE
+585,ZOMBIE_POWERUP_NUKE
+586,ZOMBIE_POWERUP_INSTA_KILL
+587,ZOMBIE_POWERUP_DOUBLE_POINTS
+588,ZOMBIE_POWERUP_MAX_AMMO
+589,ZOMBIE_POWERUP_MINIGUN
+590,ZOMBIE_POWERUP_FREE_PERK
+591,ZOMBIE_PERK_DOUBLETAP
+592,ZOMBIE_PERK_MARATHON
+593,ZOMBIE_PERK_DIVETONUKE
+594,ZOMBIE_PERK_JUGGERNAUT
+595,ZOMBIE_PERK_QUICKREVIVE
+596,ZOMBIE_PERK_FASTRELOAD
+597,ZOMBIE_PERK_PACKAPUNCH
+1505,n\levelNotify
+1506,n\lsm
+1507,n\box_indicator
+1508,n\busCmd
+1509,n\musicCmd
+1510,n\zombify
+1515,0
+1524,defaultweapon
+1525,t5_weapon_pm63_world
+1526,t5_weapon_mpl_world
+1527,semtex_bag
+1528,t5_weapon_m16a1_world
+1529,weapon_claymore
+1530,t5_sickle_world
+1531,t5_weapon_beretta682_world
+1532,t5_weapon_ak74u_world
+1533,t5_weapon_m14_world
+1534,weapon_ger_mp40_smg
+1535,t5_weapon_ithaca_world
+1536,t5_weapon_mp5_world
+1537,tag_origin
+1538,p_zom_lighthouse_door_lf
+1539,p_zom_lighthouse_door_rt
+1540,zombie_vending_doubletap
+1541,zombie_vending_packapunch
+1542,zombie_sign_please_wait
+1543,zombie_vending_jugg
+1544,zombie_power_lever_handle
+1545,zombie_vending_sleight
+1546,zombie_vending_ads
+1547,zombie_vending_marathon
+1548,zombie_vending_nuke
+1549,zombie_vending_revive
+1550,zombie_coast_bearpile
+1551,zombie_treasure_box_lid
+1552,zombie_treasure_box
+1553,p_zom_lighthouse_door_heavy
+1554,p_zom_fuse_box
+1555,p_zom_ship_controls_02_wheel
+1556,p_zom_ship_controls_01_lever
+1557,p_zom_harmonizer_knob_yellow
+1558,p_zom_harmonizer_knob_blue
+1559,p_zom_pneumatic_tube
+1560,p_zom_harmonizer_knob_orange
+1561,p_zom_harmonizer_knob_violet
+1562,p_zom_ship_door_01_logo
+1563,p_zom_shipping_container_lft_door
+1564,p_zom_shipping_container_rt_door
+1565,p_zom_ice_chunk_rocks_big_b
+1566,p_glo_rock_snow_round_large01
+1567,t5_weapon_flare
+1568,p_glo_rock_snow_round_medium01
+1569,p_glo_rock_snow_round_medium02
+1570,p_glo_rock_snow_round_medium04
+1571,p_glo_rock_snow_round_medium03
+1572,p_zom_lifeboat_iced
+1573,p_rus_desk_metal
+1574,p_rus_crate_wood_1_snow
+1575,fxanim_zom_ship_lifeboat_mod
+1576,fxanim_zom_ship_crane01_hook_mod
+1577,c_zom_soldier_body
+1578,c_zom_head_1
+1579,c_zom_head_2
+1580,c_zom_head_3
+1581,c_zom_head_4
+1582,c_zom_soldier_body_g_upclean
+1583,c_zom_soldier_body_g_rarmoff
+1584,c_zom_soldier_body_g_larmoff
+1585,c_zom_soldier_body_g_behead
+1586,c_zom_soldier_body_g_lowclean
+1587,c_zom_soldier_body_g_rlegoff
+1588,c_zom_soldier_body_g_llegoff
+1589,c_zom_soldier_body_g_legsoff
+1590,c_zom_barechest_body_g_rarmspawn
+1591,c_zom_barechest_body_g_larmspawn
+1592,c_zom_barechest_body_g_rlegspawn
+1593,c_zom_barechest_body_g_llegspawn
+1594,t5_weapon_1911_world
+1595,weapon_m67_grenade
+1596,projectile_m67fraggrenade
+1597,c_zom_scuba_body
+1598,c_zom_head_scubamask
+1599,c_zom_scuba_body_g_upclean
+1600,c_zom_scuba_body_g_rarmoff
+1601,c_zom_scuba_body_g_larmoff
+1602,c_zom_scuba_body_g_torso
+1603,c_zom_scuba_body_g_behead
+1604,c_zom_scuba_body_g_lowclean
+1605,c_zom_scuba_body_g_rlegoff
+1606,c_zom_scuba_body_g_llegoff
+1607,c_zom_scuba_body_g_legsoff
+1608,c_zom_scuba_body_g_rlegspawn
+1609,c_zom_scuba_body_g_llegspawn
+1610,c_zom_barechest_body
+1611,c_zom_beanie
+1612,c_zom_no_beanie
+1613,c_zom_barechest_body_g_upclean
+1614,c_zom_barechest_body_g_rarmoff
+1615,c_zom_barechest_body_g_larmoff
+1616,c_zom_barechest_body_g_torso
+1617,c_zom_barechest_body_g_behead
+1618,c_zom_barechest_body_g_lowclean
+1619,c_zom_barechest_body_g_rlegoff
+1620,c_zom_barechest_body_g_llegoff
+1621,c_zom_barechest_body_g_legsoff
+1622,c_zom_george_romero_light_fb
+1623,viewmodel_zom_gellar_arms
+1624,viewmodel_zom_englund_arms
+1625,viewmodel_zom_rooker_arms
+1626,viewmodel_zom_trejo_arms
+1627,p_zom_vril_device
+1628,p_zom_vodka_bottle
+1629,p_zom_fuse
+1630,p_zom_ice_chunk_03
+1631,p_zom_minisub
+1632,weapon_semtex_grenade
+1633,projectile_semtex_grenade
+1634,weapon_claymore_no_legs
+1635,t5_weapon_1911_rh_world
+1636,projectile_m203grenade
+1637,t5_weapon_coltpython_world
+1638,t5_weapon_cz75_world
+1639,t5_weapon_g11_world_mp
+1640,t5_weapon_famas_world
+1641,t5_weapon_pm63_dw_rh_world
+1642,t5_weapon_spectre_world
+1643,weapon_mp_mp40_smg
+1644,t5_weapon_cz75_dw_rh_world
+1645,t5_weapon_spas_world
+1646,t5_weapon_hs10_world
+1647,t5_weapon_hs10_dw_rh_world
+1648,t5_weapon_aug_world
+1649,t5_weapon_galil_world
+1650,t5_weapon_commando_world
+1651,t5_weapon_fal_world
+1652,t5_weapon_dragunov_world
+1653,t5_weapon_l96a1_world
+1654,t5_weapon_rpk_world
+1655,t5_weapon_hk21_world
+1656,t5_weapon_law_world
+1657,t5_weapon_law_stow
+1658,projectile_at4
+1659,t5_weapon_ex41_world
+1660,weapon_usa_ray_gun
+1661,tag_flash
+1662,t5_weapon_mp_crossbow_world
+1663,t5_weapon_mp_crossbow_stow
+1664,t5_weapon_crossbow_bolt
+1665,t5_weapon_human_gun_world
+1666,t5_weapon_zom_sniper_world
+1667,t5_weapon_zom_sniper_projectile
+1668,t5_nesting_bomb_viewmodel
+1669,weapon_zombie_monkey_bomb
+1670,t5_weapon_ballistic_knife_world
+1671,t5_weapon_ballistic_knife_blade
+1672,t5_weapon_dw_sog_knife_world
+1673,t5_weapon_dw_sickle_world
+1674,weapon_mp_sticky_grenade
+1675,t5_weapon_carry_minigun_world
+1676,weapon_usa_tesla
+1677,char_ger_zombieeye
+1678,p_zom_win_bars_01_vert04_bend_180
+1679,p_zom_win_bars_01_vert01_bend_180
+1680,p_zom_win_bars_01_vert04_bend
+1681,p_zom_win_bars_01_vert01_bend
+1682,p_zom_win_cell_bars_01_vert04_bent
+1683,p_zom_win_cell_bars_01_vert01_bent
+1684,p_zom_counter_0
+1685,p_zom_counter_1
+1686,p_zom_counter_2
+1687,p_zom_counter_3
+1688,p_zom_counter_4
+1689,p_zom_counter_5
+1690,p_zom_counter_6
+1691,p_zom_counter_7
+1692,p_zom_counter_8
+1693,p_zom_counter_9
+1694,zombie_revive
+1695,zombie_z_money_icon
+1696,tag_origin_animate
+1697,fx
+1698,t5_weapon_ballistic_knife_blade_retrieve
+1699,weapon_parabolic_knife
+1700,world_knife_bowie
+1701,viewmodel_usa_pow_arms
+1702,viewhands_usmc
+1703,c_zom_sarah_michelle_gellar_fb_player
+1704,c_zom_robert_englund_fb_player
+1705,c_zom_danny_trejo_fb_player
+1706,c_zom_michael_rooker_fb_player
+1707,grenade_bag
+1708,zombie_teddybear
+1709,zombie_bomb
+1710,zombie_skull
+1711,zombie_x2_icon
+1712,zombie_ammocan
+1713,zombie_carpenter
+1714,zombie_firesale
+1715,zombie_pickup_minigun
+1716,zombie_pickup_perk_bottle
+1717,zombie_3rd_perk_bottle_doubletap
+1718,zombie_3rd_perk_bottle_jugg
+1719,zombie_3rd_perk_bottle_revive
+1720,zombie_3rd_perk_bottle_sleight
+1721,zombie_3rd_perk_bottle_marathon
+1722,zombie_3rd_perk_bottle_nuke
+1723,zombie_3rd_perk_bottle_ads
+1724,zombie_vending_doubletap_on
+1725,zombie_vending_marathon_on
+1726,zombie_vending_nuke_on
+1727,zombie_vending_ads_on
+1728,zombie_vending_jugg_on
+1729,zombie_vending_revive_on
+1730,zombie_vending_sleight_on
+1731,zombie_vending_packapunch_on
+1732,viewmodel_knife_bowie
+1733,t5_weapon_engineer_club
+1734,c_zom_george_romero_zombiefied_fb
+1735,c_usa_pent_ciaagent_body
+1736,c_zom_head_human
+1737,t5_nesting_bomb_world_doll1_dempsey
+1738,t5_nesting_bomb_world_doll2_dempsey
+1739,t5_nesting_bomb_world_doll3_dempsey
+1740,t5_nesting_bomb_world_doll4_dempsey
+1741,t5_nesting_bomb_world_doll1_nikolai
+1742,t5_nesting_bomb_world_doll2_nikolai
+1743,t5_nesting_bomb_world_doll3_nikolai
+1744,t5_nesting_bomb_world_doll4_nikolai
+1745,t5_nesting_bomb_world_doll1_takeo
+1746,t5_nesting_bomb_world_doll2_takeo
+1747,t5_nesting_bomb_world_doll3_takeo
+1748,t5_nesting_bomb_world_doll4_takeo
+1749,t5_nesting_bomb_world_doll1_richtofen
+1750,t5_nesting_bomb_world_doll2_richtofen
+1751,t5_nesting_bomb_world_doll3_richtofen
+1752,t5_nesting_bomb_world_doll4_richtofen
+1753,viewmodel_hands_no_model
+2036,maps/zombie/fx_dust_ceiling_impact_lg_mdbrown
+2037,misc/fx_zombie_couch_effect
+2038,destructibles/fx_dest_fire_vert
+2039,env/electrical/fx_elec_wire_spark_burst
+2040,env/electrical/fx_elec_wire_spark_dl_oneshot
+2041,misc/fx_zombie_elec_trail
+2042,misc/fx_zombie_zapper_light_green
+2043,misc/fx_zombie_zapper_light_red
+2044,fx_zombie_light_elec_room_on
+2045,misc/fx_zombie_elec_trail_oneshot
+2046,maps/zombie/fx_zmb_coast_weapon_box_marker
+2047,maps/zombie/fx_zombie_coast_marker_fl
+2048,maps/zombie/fx_zombie_dog_explosion
+2049,maps/zombie/fx_zombie_coast_snow_oneshot
+2050,maps/zombie/fx_zmb_coast_electrified_torso
+2051,maps/zombie/fx_zmb_coast_morse_code
+2052,maps/zombie/fx_zmb_coast_waterfreeze_lower_body
+2053,maps/zombie/fx_zmb_coast_flare
+2054,maps/zombie/fx_zmb_coast_flare_no_dlight
+2055,maps/zombie/fx_zmb_coast_dest_fuse_box
+2056,maps/zombie/fx_zmb_coast_rtg_gen_glow
+2057,maps/zombie/fx_zombie_boss_water_intro
+2058,maps/zombie/fx_zombie_boss_water_boil
+2059,maps/zombie/fx_zombie_boss_water_boil_sm
+2060,maps/zombie/fx_zmb_coast_spotlight_main
+2061,maps/zombie/fx_zmb_coast_spotlight_burst
+2062,env/fire/fx_fire_line_xsm
+2063,maps/zombie/fx_zmb_coast_sparks_int_runner
+2064,maps/zombie/fx_zmb_coast_packapunch
+2065,maps/zombie/fx_zmb_coast_packapunch_rising
+2066,maps/zombie/fx_zmb_coast_spotlight_packapunch
+2067,maps/zombie/fx_zmb_coast_spotlight_pap_202
+2068,maps/zombie/fx_zmb_coast_ray_moon_md
+2069,maps/zombie/fx_zmb_coast_ray_moon_lg
+2070,maps/zombie/fx_zmb_coast_light_tinhat_cage
+2071,maps/zombie/fx_zmb_coast_light_floodlight
+2072,maps/zombie/fx_zmb_coast_perk_dlight
+2073,env/light/fx_light_bulb_incandescent_red
+2074,env/light/fx_light_bulb_incandescent
+2075,maps/zombie/fx_zmb_coast_light_lantern
+2076,env/weather/fx_lightning_flash_single
+2077,maps/zombie/fx_zombie_coast_snow_med
+2078,maps/zombie/fx_zmb_coast_blizzard_med
+2079,maps/zombie/fx_zmb_coast_snow_gust_xsm
+2080,maps/zombie/fx_zmb_coast_snow_gust_sml
+2081,maps/zombie/fx_zmb_coast_snow_gust_med
+2082,maps/zombie/fx_zmb_coast_snow_gust_vertical
+2083,maps/zombie/fx_zmb_coast_snow_window
+2084,maps/zombie/fx_zmb_coast_snowfall_entrance_lrg
+2085,maps/zombie/fx_zmb_coast_snowfall_ledge
+2086,maps/zombie/fx_zmb_coast_cloud_1
+2087,maps/zombie/fx_zmb_coast_cloud_2
+2088,maps/zombie/fx_zmb_coast_lightning_burst
+2089,maps/zombie/fx_zmb_coast_lightning_d_light
+2090,env/weather/fx_lightning_flash_single_md
+2091,maps/zombie/fx_zmb_coast_lightning_intro_xlg
+2092,maps/zombie/fx_zmb_coast_interior_fog
+2093,maps/zombie/fx_zmb_coast_corridor_fog
+2094,maps/zombie/fx_zmb_coast_offshore_fog_1
+2095,maps/zombie/fx_zmb_coast_beam_submarine
+2096,maps/zombie/fx_zmb_coast_beam_vert_shaft
+2097,maps/zombie/fx_zmb_coast_sacrifice_flash
+2098,maps/zombie/fx_zmb_coast_vault_door_glow
+2099,maps/zombie/fx_zombie_auto_turret_light
+2100,maps/zombie/fx_mp_zombie_hand_snow_burst
+2101,maps/zombie/fx_mp_zombie_body_snow_billowing
+2102,maps/zombie/fx_mp_zombie_body_snow_falling
+2103,maps/zombie/fx_mp_zombie_hand_water_burst
+2104,maps/zombie/fx_mp_zombie_body_water_billowing
+2105,maps/zombie/fx_zmb_coast_director_water_burst
+2106,maps/zombie/fx_zmb_coast_director_water_burst_sm
+2107,maps/zombie/fx_zmb_coast_director_water_trail
+2108,maps/zombie/fx_zmb_director_glow_docile
+2109,impacts/fx_large_woodhit
+2110,maps/zombie/fx_zombie_bar_break
+2111,maps/zombie/fx_zombie_bar_break_lite
+2112,maps/zombie/fx_fog_zombie_amb
+2113,env/light/fx_ray_sun_sm_short
+2114,misc/fx_zombie_eye_single
+2115,impacts/fx_flesh_hit
+2116,misc/fx_zombie_bloodsplat
+2117,misc/fx_zombie_bloodspurt
+2118,maps/zombie/fx_zombie_tesla_neck_spurt
+2119,maps/zombie/fx_zombie_body_wtr_burst
+2120,maps/zombie/fx_zombie_body_wtr_billowing
+2121,maps/zombie/fx_zombie_body_wtr_falling
+2122,maps/zombie/fx_mp_zombie_hand_dirt_burst
+2123,maps/zombie/fx_mp_zombie_body_dirt_billowing
+2124,maps/zombie/fx_mp_zombie_body_dust_falling
+2125,env/fire/fx_fire_player_sm_1sec
+2126,env/fire/fx_fire_player_md
+2127,env/fire/fx_fire_player_torso
+2128,explosions/fx_default_explosion
+2129,weapon/bouncing_betty/fx_explosion_betty_generic
+2130,misc/fx_grain_test
+2131,weapon/claymore/fx_claymore_laser
+2132,weapon/crossbow/fx_trail_crossbow_blink_grn_os
+2133,weapon/crossbow/fx_trail_crossbow_blink_red_os
+2134,weapon/muzzleflashes/fx_pilot_light
+2135,weapon/bullet/fx_flesh_gib_fatal_01
+2136,trail/fx_trail_blood_streak
+2137,impacts/fx_flesh_hit_neck_fatal
+2138,misc/fx_zombie_powerup_on
+2139,misc/fx_zombie_powerup_grab
+2140,misc/fx_zombie_powerup_wave
+2141,misc/fx_zombie_powerup_on_red
+2142,misc/fx_zombie_powerup_solo_on
+2143,misc/fx_zombie_powerup_solo_grab
+2144,misc/fx_zombie_mini_nuke
+2145,misc/fx_zombie_cola_dtap_on
+2146,maps/zombie/fx_zmb_cola_staminup_on
+2147,misc/fx_zombie_cola_jugg_on
+2148,misc/fx_zombie_cola_revive_on
+2149,misc/fx_zombie_cola_on
+2150,maps/zombie/fx_zombie_packapunch
+2151,maps/zombie/fx_zmb_cola_revive_flicker
+2152,maps/zombie/fx_zmb_phdflopper_exp
+2153,weapon/freeze_gun/fx_freezegun_shatter
+2154,weapon/freeze_gun/fx_freezegun_crumple
+2155,weapon/freeze_gun/fx_freezegun_smoke_cloud
+2156,maps/zombie/fx_zombie_freeze_torso
+2157,maps/zombie/fx_zombie_freeze_md
+2158,weapon/freeze_gun/fx_exp_freezegun_impact
+2159,weapon/freeze_gun/fx_trail_freezegun_blood_streak
+2160,system_elements/fx_null
+2161,maps/zombie/fx_zombie_tesla_bolt_secondary
+2162,maps/zombie/fx_zombie_tesla_shock
+2163,maps/zombie/fx_zombie_tesla_shock_secondary
+2164,maps/zombie/fx_zombie_tesla_rail_view
+2165,maps/zombie/fx_zombie_tesla_tube_view
+2166,maps/zombie/fx_zombie_tesla_tube_view2
+2167,maps/zombie/fx_zombie_tesla_tube_view3
+2168,maps/zombie/fx_zombie_tesla_rail_view_ug
+2169,maps/zombie/fx_zombie_tesla_tube_view_ug
+2170,maps/zombie/fx_zombie_tesla_tube_view2_ug
+2171,maps/zombie/fx_zombie_tesla_tube_view3_ug
+2172,maps/zombie/fx_zombie_tesla_shock_eyes
+2173,maps/zombie/fx_zombie_boss_grnd_hit
+2174,maps/zombie/fx_zombie_boss_spawn
+2175,maps/zombie/fx_zombie_boss_weapon_light
+2176,maps/zombie/fx_zombie_boss_weapon_light_big
+2177,maps/zombie/fx_zombie_boss_weapon_light_blink
+2178,maps/zombie/fx_zombie_boss_weapon_docile
+2179,maps/zombie/fx_zombie_boss_death_head
+2180,maps/zombie/fx_zombie_boss_death_torso
+2181,maps/zombie/fx_zombie_boss_weapon_defeat
+2182,weapon/human_gun/fx_hgun_impact_exp_lrg
+2183,weapon/human_gun/fx_hgun_impact_exp_lrg_ug
+2184,weapon/human_gun/fx_hgun_reload
+2185,weapon/human_gun/fx_hgun_reload_ug
+2186,weapon/human_gun/fx_hgun_1st_hit_glow_zombie
+2187,weapon/human_gun/fx_hgun_1st_hit_glow_zombie_ug
+2188,weapon/human_gun/fx_hgun_timer_glow_zombie_ug
+2189,weapon/human_gun/fx_hgun_2nd_hit_glow_zombie_ug
+2190,weapon/human_gun/fx_hgun_explosion_ug
+2191,maps/zombie/fx_zmb_coast_jackal_death
+2192,maps/zombie/fx_zmb_trail_doll_blue
+2193,maps/zombie/fx_zmb_trail_doll_green
+2194,maps/zombie/fx_zmb_trail_doll_red
+2195,maps/zombie/fx_zmb_trail_doll_yellow
+2232,011tag_origin
+2488,zombie_death
+2489,level_end
+2490,default
+2491,flashbang
+2492,dog_bite
+2493,pain
+2494,death
+2495,explosion
+2496,tank_mantle
+2497,chaplincheat
+2498,electrocution
+2503,briefing
+2504,loadout_splitscreen
+2536,zom_hud_icon_fuse
+2537,zom_hud_icon_bottle
+2538,zom_hud_icon_vril
+2539,hud_chalk_1
+2540,hud_chalk_2
+2541,hud_chalk_3
+2542,hud_chalk_4
+2543,hud_chalk_5
+2544,zom_icon_community_pot
+2545,zom_icon_community_pot_strip
+2546,zom_icon_player_life
+2547,black
+2548,overlay_low_health
+2549,overlay_low_health_compass
+2550,hud_grenadeicon
+2551,hud_grenadepointer
+2552,hud_burningcaricon
+2553,hud_burningbarrelicon
+2554,white
+2555,minimap_icon_mystery_box
+2556,specialty_instakill_zombies
+2557,specialty_firesale_zombies
+2558,specialty_doublepoints_zombies
+2559,zom_icon_bonfire
+2560,zom_icon_minigun
+2561,specialty_doubletap_zombies
+2562,specialty_marathon_zombies
+2563,specialty_divetonuke_zombies
+2564,specialty_ads_zombies
+2565,specialty_juggernaut_zombies
+2566,specialty_quickrevive_zombies
+2567,specialty_fastreload_zombies
+2568,specialty_juggernaut_zombies_pro
+2569,specialty_quickrevive_zombies_pro
+2570,specialty_fastreload_zombies_pro
+2571,minimap_icon_juggernog
+2572,minimap_icon_revive
+2573,minimap_icon_reload
+2687,1 defaultweapon
+2688,2 m1911_zm
+2689,3 frag_grenade_zm
+2690,4 sticky_grenade_zm
+2691,5 claymore_zm
+2692,6 m1911_upgraded_zm
+2693,7 m1911lh_upgraded_zm
+2694,8 python_zm
+2695,9 python_upgraded_zm
+2696,10 cz75_zm
+2697,11 cz75_upgraded_zm
+2698,12 m14_zm
+2699,13 m14_upgraded_zm
+2700,14 m16_zm
+2701,15 m16_gl_upgraded_zm
+2702,16 gl_m16_upgraded_zm
+2703,17 g11_lps_zm
+2704,18 g11_lps_upgraded_zm
+2705,19 famas_zm
+2706,20 famas_upgraded_zm
+2707,21 ak74u_zm
+2708,22 ak74u_upgraded_zm
+2709,23 mp5k_zm
+2710,24 mp5k_upgraded_zm
+2711,25 mpl_zm
+2712,26 mpl_upgraded_zm
+2713,27 pm63_zm
+2714,28 pm63_upgraded_zm
+2715,29 pm63lh_upgraded_zm
+2716,30 spectre_zm
+2717,31 spectre_upgraded_zm
+2718,32 mp40_zm
+2719,33 mp40_upgraded_zm
+2720,34 cz75dw_zm
+2721,35 cz75lh_zm
+2722,36 cz75dw_upgraded_zm
+2723,37 cz75lh_upgraded_zm
+2724,38 ithaca_zm
+2725,39 ithaca_upgraded_zm
+2726,40 rottweil72_zm
+2727,41 rottweil72_upgraded_zm
+2728,42 spas_zm
+2729,43 spas_upgraded_zm
+2730,44 hs10_zm
+2731,45 hs10_upgraded_zm
+2732,46 hs10lh_upgraded_zm
+2733,47 aug_acog_zm
+2734,48 aug_acog_mk_upgraded_zm
+2735,49 mk_aug_upgraded_zm
+2736,50 galil_zm
+2737,51 galil_upgraded_zm
+2738,52 commando_zm
+2739,53 commando_upgraded_zm
+2740,54 fnfal_zm
+2741,55 fnfal_upgraded_zm
+2742,56 dragunov_zm
+2743,57 dragunov_upgraded_zm
+2744,58 l96a1_zm
+2745,59 l96a1_upgraded_zm
+2746,60 rpk_zm
+2747,61 rpk_upgraded_zm
+2748,62 hk21_zm
+2749,63 hk21_upgraded_zm
+2750,64 m72_law_zm
+2751,65 m72_law_upgraded_zm
+2752,66 china_lake_zm
+2753,67 china_lake_upgraded_zm
+2754,68 ray_gun_zm
+2755,69 ray_gun_upgraded_zm
+2756,70 crossbow_explosive_zm
+2757,71 crossbow_explosive_upgraded_zm
+2758,72 humangun_zm
+2759,73 humangun_upgraded_zm
+2760,74 sniper_explosive_zm
+2761,75 sniper_explosive_upgraded_zm
+2762,76 zombie_nesting_dolls
+2763,77 knife_ballistic_zm
+2764,78 knife_ballistic_upgraded_zm
+2765,79 knife_ballistic_sickle_zm
+2766,80 knife_ballistic_sickle_upgraded_zm
+2767,81 explosive_bolt_zm
+2768,82 explosive_bolt_upgraded_zm
+2769,83 sniper_explosive_bolt_zm
+2770,84 sniper_explosive_bolt_upgraded_zm
+2771,85 minigun_zm
+2772,86 tesla_gun_zm
+2773,87 knife_zm
+2774,88 bowie_knife_zm
+2775,89 syrette_sp
+2776,90 zombie_perk_bottle_doubletap
+2777,91 zombie_perk_bottle_jugg
+2778,92 zombie_perk_bottle_revive
+2779,93 zombie_perk_bottle_sleight
+2780,94 zombie_knuckle_crack
+2781,95 zombie_perk_bottle_marathon
+2782,96 zombie_perk_bottle_nuke
+2783,97 zombie_perk_bottle_deadshot
+2784,98 zombie_bowie_flourish
+2785,99 sickle_knife_zm
+2786,100 zombie_sickle_flourish
+2787,101 zombie_nesting_doll_single
+2951,headicon_american
+2998,f7fffffd7dfbfffffffffffff3
+2999,misc_freefall
+3000,defaultvehicle
+3095,generic_human
+3096,vehicles
+3097,fxanim_props
+3098,player
+3099,tank
+3100,animated_props
+3101,dog
+3102,zombie_cymbal_monkey
+3103,zombie_dog
+3104,fxanim_props_dlc3
+3105,zombie_coast
+3106,multiplayer

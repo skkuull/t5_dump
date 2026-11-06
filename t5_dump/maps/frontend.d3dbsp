@@ -1,0 +1,713 @@
+{
+"exposure" "0.7"
+"sunshadowintensity" "17"
+"_sunshadowcolor" "0.45 0.51 0.61"
+"sunlight" "4"
+"suncolor" "1 1 1"
+"ambientintensity" "1"
+"_ambientcolor" "0.75 0.75 0.75"
+"newsun" "1"
+"sundirection" "-143 200 0"
+"classname" "worldspawn"
+"skyboxmodel" "skybox_sp_frontend"
+}
+{
+"classname" "script_struct"
+"origin" "245.5 257.5 23.5"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "248 227.5 23.5"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "63.5 231 23.5"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "33.5 232 23.5"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "-107 259 23.5"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "-107 229 23.5"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "-112 445 14"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "-48.5 404 14"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "239 484 14"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "243 532.5 14"
+"script_label" "looper"
+"script_sound" "amb_electrical_motor"
+"targetname" "amb_electrical_motor"
+}
+{
+"classname" "script_struct"
+"origin" "243.5 532 27.5"
+"script_label" "random"
+"script_sound" "amb_data_flow_oneshots"
+"targetname" "amb_electrical_motor"
+"script_wait_min" "0.5"
+"script_wait_max" "2"
+}
+{
+"classname" "script_struct"
+"origin" "242.5 477.5 27.5"
+"script_label" "random"
+"script_sound" "amb_data_flow_oneshots"
+"targetname" "amb_electrical_motor"
+"script_wait_min" "0.5"
+"script_wait_max" "2"
+}
+{
+"classname" "script_struct"
+"origin" "239.5 244 27.5"
+"script_label" "random"
+"script_sound" "amb_data_flow_oneshots"
+"targetname" "amb_electrical_motor"
+"script_wait_min" "0.5"
+"script_wait_max" "2"
+}
+{
+"classname" "script_struct"
+"origin" "48 233.5 27.5"
+"script_label" "random"
+"script_sound" "amb_data_flow_oneshots"
+"targetname" "amb_electrical_motor"
+"script_wait_min" "0.5"
+"script_wait_max" "2"
+}
+{
+"classname" "script_struct"
+"origin" "-104.5 244 27.5"
+"script_label" "random"
+"script_sound" "amb_data_flow_oneshots"
+"targetname" "amb_electrical_motor"
+"script_wait_min" "0.5"
+"script_wait_max" "2"
+}
+{
+"classname" "script_struct"
+"origin" "89 414.5 118"
+"script_label" "looper"
+"script_sound" "amb_light_buzz_chair"
+"targetname" "amb_light_buzz_chair"
+}
+{
+"classname" "script_struct"
+"origin" "46 363.5 109"
+"script_label" "looper"
+"script_sound" "amb_light_buzz_chair"
+"targetname" "amb_light_buzz_chair"
+}
+{
+"classname" "script_struct"
+"origin" "64 230.5 144.5"
+"script_label" "looper"
+"script_sound" "amb_air_vents"
+"targetname" "amb_air_vents"
+}
+{
+"classname" "script_struct"
+"origin" "44 329 14"
+"script_label" "looper"
+"script_sound" "amb_mainframe_loop"
+"targetname" "amb_mainframe_loop"
+}
+{
+"classname" "script_model"
+"model" "p_int_monitor_b_ui3d"
+"angles" "0 2.50448e-006 0"
+"targetname" "computer"
+"origin" "-22.5 594 41"
+}
+{
+"classname" "info_player_start"
+"angles" "358.349 289.541 0.51099"
+"origin" "56 457 40"
+}
+{
+"classname" "script_origin"
+"targetname" "security_camera2"
+"spawnflags" "2"
+"origin" "199 236 88"
+"angles" "0 118.2 0"
+}
+{
+"classname" "script_origin"
+"targetname" "security_camera1"
+"spawnflags" "2"
+"origin" "69.2001 584 112"
+"angles" "35.6 270 0"
+}
+{
+"classname" "script_origin"
+"targetname" "security_camera"
+"spawnflags" "2"
+"origin" "243.5 478.3 105.8"
+"angles" "15 180 1.11957e-006"
+}
+{
+"classname" "script_model"
+"model" "p_rus_security_monitor_testpat"
+"origin" "257.7 513.1 49.8"
+"angles" "0 295.8 0"
+"targetname" "security_monitor_01"
+}
+{
+"targetname" "monitor_04"
+"angles" "0 148.1 0"
+"modelscale" "1"
+"origin" "2.89986 335.8 60.8"
+"model" "p_int_monitor_c_bink"
+"classname" "script_model"
+"script_noteworthy" "p_int_monitor_c"
+}
+{
+"classname" "script_model"
+"model" "p_int_monitor_a_bink"
+"origin" "48 338.4 51.5"
+"angles" "0 183 0"
+"targetname" "monitor_01"
+"script_noteworthy" "p_int_monitor_a"
+}
+{
+"classname" "script_model"
+"model" "p_int_divo"
+"origin" "8.79977 328.3 90.5"
+"modelscale" "1"
+"angles" "0 157 0"
+"targetname" "tv_wall_anim_extra_props"
+}
+{
+"classname" "script_model"
+"model" "p_pent_reel_large_gray_plastic"
+"angles" "282.8 7 0.000135937"
+"origin" "119.7 412.8 72.3"
+"targetname" "left_tv_anim_extra_props"
+}
+{
+"classname" "script_model"
+"model" "p_pent_reel_large_gray_plastic"
+"angles" "270 7 0.000127921"
+"origin" "117.2 412.5 70.3"
+"targetname" "left_tv_anim_extra_props"
+}
+{
+"classname" "script_model"
+"model" "p_rus_security_monitor_extracam"
+"origin" "-113.8 509.4 43"
+"angles" "0 75.4 0"
+"targetname" "security_monitor_xc_04"
+}
+{
+"classname" "script_model"
+"model" "p_int_monitor_b_bink"
+"origin" "-32.8999 361.9 8"
+"angles" "0 132 0"
+"targetname" "monitor_08"
+"script_noteworthy" "p_int_monitor_b"
+}
+{
+"classname" "script_model"
+"model" "p_int_security_camera"
+"angles" "356.325 207.979 6.88368"
+"origin" "209.6 218.3 88.4"
+"targetname" "awesome_camera"
+}
+{
+"targetname" "monitor_ui3d_01"
+"angles" "0 223.8 0"
+"modelscale" "1"
+"origin" "106.7 405.7 39.5"
+"model" "p_int_monitor_c_ui3d"
+"classname" "script_model"
+"script_noteworthy" "p_int_monitor_c"
+}
+{
+"targetname" "security_monitor_xc"
+"angles" "0 223.3 0"
+"origin" "109.4 412.1 30"
+"model" "p_rus_security_monitor_extracam"
+"classname" "script_model"
+}
+{
+"classname" "script_model"
+"model" "p_int_monitor_c_bink"
+"origin" "6.49996 336.7 31"
+"modelscale" "1"
+"angles" "0 154.8 0"
+"targetname" "monitor_02"
+"script_noteworthy" "p_int_monitor_c"
+}
+{
+"classname" "script_model"
+"model" "p_int_security_camera"
+"angles" "8.37468e-006 3.18772e-006 37.2"
+"origin" "68 602.3 116.1"
+"targetname" "awesome_camera"
+}
+{
+"classname" "script_model"
+"model" "p_int_security_camera"
+"angles" "0 270 16.8"
+"origin" "265.2 478.6 116.4"
+"targetname" "awesome_camera"
+}
+{
+"origin" "58.8999 377.4 0.200001"
+"angles" "0 111.7 0"
+"classname" "script_model"
+"model" "p_int_stool"
+"targetname" "int_stool"
+}
+{
+"classname" "script_struct"
+"origin" "56 452 56"
+"angles" "0 270 0"
+"targetname" "int_anims_align_struct"
+}
+{
+"classname" "script_struct"
+"origin" "56 452 56"
+"angles" "0 270 0"
+"targetname" "player_release_align_struct"
+}
+{
+"classname" "script_model"
+"origin" "-1.50004 331.2 0"
+"model" "p_int_tv_cart"
+"angles" "0 148.5 0"
+"targetname" "tv_wall_anim_extra_props"
+}
+{
+"classname" "script_model"
+"model" "p_int_monitor_b_bink"
+"origin" "35 325.5 65.8"
+"angles" "0 167.7 0"
+"targetname" "monitor_06"
+"script_noteworthy" "p_int_monitor_b"
+}
+{
+"classname" "script_model"
+"model" "p_rus_security_monitor_testpat"
+"origin" "-113.8 509.6 43"
+"angles" "0 75.4 0"
+"targetname" "security_monitor_04"
+}
+{
+"targetname" "monitor_07"
+"angles" "0 108.7 0"
+"modelscale" "1"
+"origin" "-51.2998 401 65.8"
+"model" "p_int_monitor_c_bink"
+"classname" "script_model"
+"script_noteworthy" "p_int_monitor_c"
+}
+{
+"classname" "script_model"
+"model" "p_int_monitor_a_bink"
+"origin" "-44.5 403.7 51.5"
+"angles" "0 112.2 0"
+"targetname" "monitor_09"
+"script_noteworthy" "p_int_monitor_a"
+}
+{
+"classname" "script_model"
+"model" "p_rus_security_monitor_testpat"
+"origin" "109.4 412.1 30"
+"angles" "0 223.5 0"
+"targetname" "security_monitor"
+}
+{
+"targetname" "security_monitor_xc_01"
+"angles" "0 295.8 0"
+"origin" "257.7 513.1 49.8"
+"model" "p_rus_security_monitor_extracam"
+"classname" "script_model"
+}
+{
+"targetname" "stool_movespot"
+"model" "p_int_stool"
+"classname" "script_struct"
+"angles" "0 111.7 0"
+"origin" "16.8999 367.4 0.200001"
+}
+{
+"classname" "script_model"
+"model" "p_rus_security_monitor_extracam"
+"origin" "-111.6 441.8 36"
+"angles" "0 80.7 0"
+"targetname" "security_monitor_xc_02"
+}
+{
+"targetname" "security_monitor_02"
+"angles" "0 80.7 0"
+"origin" "-111.7 441.9 36"
+"model" "p_rus_security_monitor_testpat"
+"classname" "script_model"
+}
+{
+"classname" "script_model"
+"model" "p_int_digivolt"
+"origin" "-8.20023 338.1 90.8"
+"angles" "0 147.2 0"
+"targetname" "tv_wall_anim_extra_props"
+}
+{
+"classname" "script_model"
+"model" "p_int_blue_door"
+"angles" "0 3.18772e-006 0"
+"targetname" "int_room_door"
+"origin" "132 206.5 0"
+}
+{
+"classname" "script_struct"
+"origin" "68.5 424.8 48.8"
+"targetname" "interstitial"
+"angles" "0 270 0"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "115.4 264.4 8.5"
+"angles" "0 203.6 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "189.2 398.2 3.2"
+"angles" "0 288.6 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "-42.1001 367.9 3.7"
+"angles" "0 109.4 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "76.1001 538.9 3.7"
+"angles" "0 19.4 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "98.7002 354.8 9.7"
+"angles" "0 222.4 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "82.8999 464 9.7"
+"angles" "0 49.6 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "167 478.3 9.7"
+"angles" "0 329.2 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "12.1001 478.1 3.7"
+"angles" "0 70.6 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "109.5 432.9 3.7"
+"angles" "0 327.6 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "32.5 405.3 9.7"
+"angles" "0 145.6 0"
+"targetname" "wires_multi"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_multi_mod"
+"origin" "-68.1001 514.6 3.7"
+"angles" "0 250.6 0"
+"targetname" "wires_multi"
+}
+{
+"model" "*1"
+"origin" "24 414 10"
+"classname" "script_brushmodel"
+"targetname" "frontend_cart_clip"
+}
+{
+"classname" "script_model"
+"model" "p_int_monitor_c_bink"
+"origin" "110.2 394.9 -50"
+"modelscale" "1"
+"angles" "0 225.4 0"
+"targetname" "monitor_left_bink"
+"script_noteworthy" "p_int_monitor_c"
+}
+{
+"angles" "0 130.2 0"
+"origin" "30.2998 427.3 34"
+"model" "p_int_microphone"
+"classname" "script_model"
+"targetname" "microphone"
+"script_noteworthy" "cart_props"
+}
+{
+"classname" "script_model"
+"model" "p_int_surgical_scalpul"
+"origin" "43 403.2 33.7"
+"angles" "0 303.1 0"
+"targetname" "scapel_1"
+"script_noteworthy" "cart_props"
+}
+{
+"classname" "script_model"
+"model" "p_int_surgical_clippers"
+"origin" "38.2002 401.7 33.5"
+"angles" "0 290.2 0"
+"targetname" "clippers"
+"script_noteworthy" "cart_props"
+}
+{
+"classname" "script_model"
+"model" "p_int_surgical_clip"
+"origin" "34.2002 401.6 33.5"
+"angles" "0 291.2 0"
+"targetname" "snips"
+"script_noteworthy" "cart_props"
+}
+{
+"classname" "script_model"
+"model" "p_int_surgical_hammer"
+"origin" "40.3999 403.6 33.7"
+"angles" "0 291.2 0"
+"targetname" "hammer"
+"script_noteworthy" "cart_props"
+}
+{
+"classname" "script_model"
+"model" "p_int_surgical_tweezer"
+"origin" "35.7998 412.2 33.5"
+"angles" "87 4.6 -90"
+"targetname" "tweezer"
+"script_noteworthy" "cart_props"
+}
+{
+"angles" "0 344.4 0"
+"origin" "35.1001 416.7 33.5"
+"model" "p_int_surgical_syringe"
+"classname" "script_model"
+"targetname" "syringe"
+"script_noteworthy" "cart_props"
+}
+{
+"classname" "script_model"
+"model" "p_int_surgical_razor"
+"origin" "31.7998 400.1 33.5"
+"angles" "0 137.6 0"
+"targetname" "razor"
+"script_noteworthy" "cart_props"
+}
+{
+"origin" "27.7002 407 34"
+"model" "p_int_surgical_clamps"
+"classname" "script_model"
+"angles" "353.8 234.6 1.74436e-005"
+"targetname" "clamp"
+"script_noteworthy" "cart_props"
+}
+{
+"angles" "349.6 219.7 6.26014e-005"
+"classname" "script_model"
+"model" "p_int_surgical_tongs"
+"origin" "25.5 411.3 34.2"
+"targetname" "tongs"
+"script_noteworthy" "cart_props"
+}
+{
+"classname" "script_model"
+"model" "p_int_surgical_scalpul"
+"origin" "44 405.2 33.7"
+"angles" "0 288.8 0"
+"targetname" "scapel_2"
+"script_noteworthy" "cart_props"
+}
+{
+"angles" "0 272.4 0"
+"modelscale" "1"
+"model" "p_int_battery"
+"origin" "111.8 459.3 0"
+"classname" "script_model"
+"targetname" "awesome_battery"
+}
+{
+"classname" "script_model"
+"model" "anim_int_interrogation_chair_ui"
+"origin" "50.8999 459.5 2"
+"angles" "0 300 0"
+"targetname" "interrogation_chair"
+}
+{
+"script_noteworthy" "p_int_monitor_a"
+"classname" "script_model"
+"model" "p_int_monitor_a_bink"
+"origin" "-25 368.2 81"
+"angles" "0 130.4 0"
+"targetname" "monitor_05"
+}
+{
+"script_noteworthy" "p_int_monitor_c"
+"classname" "script_model"
+"model" "p_int_monitor_c_bink"
+"origin" "-31 364.7 33"
+"modelscale" "1"
+"angles" "0 130.5 0"
+"targetname" "monitor_03"
+}
+{
+"classname" "trigger_radius"
+"radius" "16"
+"height" "128"
+"targetname" "stoolpush_trig"
+"origin" "57 372 19"
+}
+{
+"model" "*2"
+"origin" "-34 580 75"
+"targetname" "computer_trigger"
+"script_flag_set" "flag_frontend_usecomputer"
+"classname" "trigger_use"
+}
+{
+"classname" "script_struct"
+"angles" "17.4001 90 7.48947e-007"
+"origin" "-22 542 1"
+"targetname" "player_up_from_cpu"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_respirator_mod"
+"origin" "105 480.3 0"
+"targetname" "fxanim_escape_respirator_mod"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_tray_mod"
+"origin" "50.9 459.5 2"
+"targetname" "fxanim_escape_tray_mod"
+}
+{
+"classname" "script_model"
+"model" "fxanim_escape_int_room_wires_single_mod"
+"origin" "160 270 150"
+"targetname" "wires_single"
+}
+{
+"spawnflags" "2"
+"targetname" "fakeplayer_camera_off"
+"origin" "69 285 -163"
+"angles" "0.599987 270 7.15288e-009"
+"classname" "script_origin"
+}
+{
+"spawnflags" "17"
+"origin" "155 67 -73"
+"targetname" "muthaduckin_mason"
+"export" "1"
+"model" "c_usa_tshirt_mason_fb"
+"classname" "actor_Mason_int_escape"
+"count" "99"
+}
+{
+"classname" "script_struct"
+"origin" "66.9 253.1 -53"
+"angles" "0 60.4 0"
+"targetname" "fakeplayer_head_align_struct"
+}
+{
+"targetname" "interrogation_chair2"
+"angles" "0 90.4 0"
+"origin" "67.6 244 -107"
+"model" "anim_int_interrogation_chair_ui"
+"classname" "script_model"
+}
+{
+"classname" "script_origin"
+"origin" "59 279 -51"
+"targetname" "fakeplayer_camera"
+"spawnflags" "2"
+"angles" "10.6 282.4 1.27911e-005"
+}
+{
+"classname" "actor_Hudson_int_silhoutte"
+"model" "c_usa_interrogation_sillhouette"
+"export" "2"
+"spawnflags" "17"
+"origin" "96 16 -72"
+"count" "999"
+"targetname" "hudson"
+}
+{
+"classname" "actor_Hudson_int_silhoutte"
+"model" "c_usa_interrogation_sillhouette"
+"export" "3"
+"spawnflags" "17"
+"origin" "192 -40 -72"
+"count" "999"
+"targetname" "weaver"
+}

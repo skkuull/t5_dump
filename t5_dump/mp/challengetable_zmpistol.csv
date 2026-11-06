@@ -1,0 +1,7 @@
+a0,b1,c2,d3,e4,f5,g6,h7,i8,j9,k10,l11,m12,n13,o14,p15,q16
+1,1,ch_zm_p_m1911,ch_zm_p_m1911,500,0,3,ch_zm_p_m1911_1,CH_ZM_P_M1911_NAME_1,CH_ZM_P_M1911_DESC_1,2500,,,,,1,ch_zm_p_m1911_1
+2,,,ch_zm_p_m1911,1000,500,3,ch_zm_p_m1911_2,CH_ZM_P_M1911_NAME_2,CH_ZM_P_M1911_DESC_2,500,,,,,1,ch_zm_p_m1911_1
+3,,,ch_zm_p_m1911,2000,1000,3,ch_zm_p_m1911_3,CH_ZM_P_M1911_NAME_3,CH_ZM_P_M1911_DESC_3,1000,,,,,1,ch_zm_p_m1911_1
+4,2,ch_zm_p_python,ch_zm_p_python,500,0,3,ch_zm_p_python_1,CH_ZM_P_PYTHON_NAME_1,CH_ZM_P_PYTHON_DESC_1,2500,,,,,1,ch_zm_p_python_1
+5,,,ch_zm_p_python,1000,500,3,ch_zm_p_python_2,CH_ZM_P_PYTHON_NAME_2,CH_ZM_P_PYTHON_DESC_2,500,,,,,1,ch_zm_p_python_1
+6,,,ch_zm_p_python,2000,1000,3,ch_zm_p_python_3,CH_ZM_P_PYTHON_NAME_3,CH_ZM_P_PYTHON_DESC_3,1000,,,,,1,ch_zm_p_python_1

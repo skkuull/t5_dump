@@ -1,0 +1,13 @@
+a0,b1,c2,d3,e4,f5,g6,h7,i8,j9,k10,l11,m12,n13,o14,p15,q16
+1,1,ch_zm_p_ithaca,ch_zm_p_ithaca,500,0,3,ch_zm_p_ithaca_1,CH_ZM_P_ITHICA_NAME_1,CH_ZM_P_ITHICA_DESC_1,2500,,,,,1,ch_zm_p_ithaca_1
+2,,,ch_zm_p_ithaca,1000,500,3,ch_zm_p_ithaca_2,CH_ZM_P_ITHICA_NAME_2,CH_ZM_P_ITHICA_DESC_2,500,,,,,1,ch_zm_p_ithaca_1
+3,,,ch_zm_p_ithaca,2000,1000,3,ch_zm_p_ithaca_3,CH_ZM_P_ITHICA_NAME_3,CH_ZM_P_ITHICA_DESC_3,1000,,,,,1,ch_zm_p_ithaca_1
+4,2,ch_zm_p_spas,ch_zm_p_spas,500,0,3,ch_zm_p_spas_1,CH_ZM_P_SPAS_NAME_1,CH_ZM_P_SPAS_DESC_1,2500,,,,,1,ch_zm_p_spas_1
+5,,,ch_zm_p_spas,1000,500,3,ch_zm_p_spas_2,CH_ZM_P_SPAS_NAME_2,CH_ZM_P_SPAS_DESC_2,500,,,,,1,ch_zm_p_spas_1
+6,,,ch_zm_p_spas,2000,1000,3,ch_zm_p_spas_3,CH_ZM_P_SPAS_NAME_3,CH_ZM_P_SPAS_DESC_3,1000,,,,,1,ch_zm_p_spas_1
+7,3,ch_zm_p_g11,ch_zm_p_g11,500,0,3,ch_zm_p_g11_1,CH_ZM_P_G11_NAME_1,CH_ZM_P_G11_DESC_1,2500,,,,,1,ch_zm_p_g11_1
+8,,,ch_zm_p_g11,1000,500,3,ch_zm_p_g11_2,CH_ZM_P_G11_NAME_2,CH_ZM_P_G11_DESC_2,500,,,,,1,ch_zm_p_g11_1
+9,,,ch_zm_p_g11,2000,1000,3,ch_zm_p_g11_3,CH_ZM_P_G11_NAME_3,CH_ZM_P_G11_DESC_3,1000,,,,,1,ch_zm_p_g11_1
+10,4,ch_zm_p_aug,ch_zm_p_aug,500,0,3,ch_zm_p_aug_1,CH_ZM_P_AUG_NAME_1,CH_ZM_P_AUG_DESC_1,2500,,,,,1,ch_zm_p_aug_1
+11,,,ch_zm_p_aug,1000,500,3,ch_zm_p_aug_2,CH_ZM_P_AUG_NAME_2,CH_ZM_P_AUG_DESC_2,500,,,,,1,ch_zm_p_aug_1
+12,,,ch_zm_p_aug,2000,1000,3,ch_zm_p_aug_3,CH_ZM_P_AUG_NAME_3,CH_ZM_P_AUG_DESC_3,1000,,,,,1,ch_zm_p_aug_1

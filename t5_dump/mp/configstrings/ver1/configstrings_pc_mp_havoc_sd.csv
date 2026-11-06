@@ -1,0 +1,1267 @@
+2,cod
+3,48
+10,649.839 0.0001892 0.00095298 151.145 0.427451 0.654902 0.823529 0 7.58431 0.760784 0.945098 1 -0.536698 -0.569565 0.622536 0 120.492 1
+13,879 -95 155
+21,winner\0
+23,arcademode
+24,bg_aimSpreadMoveSpeedThreshold
+25,bg_bobMax
+26,bg_fallDamageMaxHeight
+27,bg_fallDamageMinHeight
+28,bg_foliagesnd_fastinterval
+29,bg_foliagesnd_maxspeed
+30,bg_foliagesnd_minspeed
+31,bg_foliagesnd_resetinterval
+32,bg_foliagesnd_slowinterval
+33,bg_forceExplosiveBullets
+34,bg_ladder_yawcap
+35,bg_maxGrenadeIndicatorSpeed
+36,bg_prone_yawcap
+37,bg_viewBobAmplitudeDtp
+38,bg_viewBobAmplitudeDucked
+39,bg_viewBobAmplitudeDuckedAds
+40,bg_viewBobAmplitudeProne
+41,bg_viewBobAmplitudeRoll
+42,bg_viewBobAmplitudeSprinting
+43,bg_viewBobAmplitudeStandingAds
+44,bg_vsmode_hud
+45,bg_weaponBobAmplitudeDtp
+46,bg_weaponBobAmplitudeDucked
+47,bg_weaponBobAmplitudeProne
+48,bg_weaponBobAmplitudeRoll
+49,bg_weaponBobAmplitudeSprinting
+50,bg_weaponBobLag
+51,bg_weaponBobMax
+52,blackopsmode
+53,bulletrange
+54,cg_drawTalk
+55,cg_thirdPersonAngle
+56,cg_ufo_scaler
+57,com_timescale
+58,compass
+59,dog_debug
+60,friction
+61,fs_game
+62,fs_usermapdir
+63,fxfrustumCutoff
+64,g_ScoresColor_Allies
+65,g_ScoresColor_Axis
+66,g_ScoresColor_EnemyTeam
+67,g_ScoresColor_Free
+68,g_ScoresColor_MyTeam
+69,g_ScoresColor_Spectator
+70,g_synchronousClients
+71,g_TeamColor_Allies
+72,g_TeamColor_Axis
+73,g_TeamColor_EnemyTeam
+74,g_TeamColor_EnemyTeamAlt
+75,g_TeamColor_Free
+76,g_TeamColor_MyTeam
+77,g_TeamColor_MyTeamAlt
+78,g_TeamColor_Spectator
+79,g_TeamColor_Squad
+80,g_TeamIcon_Allies
+81,g_TeamIcon_Axis
+82,g_TeamIcon_Free
+83,g_TeamIcon_Spectator
+84,g_TeamName_Allies
+85,g_TeamName_Axis
+86,jump_height
+87,jump_ladderPushVel
+88,jump_slowdownEnable
+89,jump_spreadAdd
+90,jump_stepSize
+91,mantle_check_angle
+92,mantle_check_glass_extra_range
+93,mantle_check_radius
+94,mantle_check_range
+95,mantle_debug
+96,mantle_enable
+97,mantle_view_yawcap
+98,mantle_weapon_anim_height
+99,mantle_weapon_height
+100,penetrationCount
+101,penetrationCount_allies
+102,penetrationCount_axis
+103,player_adsExitDelay
+104,player_backSpeedScale
+105,player_breath_fire_delay
+106,player_breath_gasp_lerp
+107,player_breath_gasp_scale
+108,player_breath_gasp_time
+109,player_breath_hold_lerp
+110,player_breath_hold_time
+111,player_breath_snd_delay
+112,player_breath_snd_lerp
+113,player_debugHealth
+114,player_dmgtimer_flinchTime
+115,player_dmgtimer_maxTime
+116,player_dmgtimer_minScale
+117,player_dmgtimer_stumbleTime
+118,player_dmgtimer_timePerPoint
+119,player_enduranceSpeedScale
+120,player_footstepsThreshhold
+121,player_knockbackMoveThreshhold
+122,player_moveThreshhold
+123,player_runbkThreshhold
+124,player_runThreshhold
+125,player_scopeExitOnDamage
+126,player_spectateSpeedScale
+127,player_sprintCameraBob
+128,player_sprintForwardMinimum
+129,player_sprintMinTime
+130,player_sprintRechargePause
+131,player_sprintSpeedScale
+132,player_sprintStrafeSpeedScale
+133,player_sprintThreshhold
+134,player_sprintTime
+135,player_sprintUnlimited
+136,player_strafeAnimCosAngle
+137,player_strafeSpeedScale
+138,player_turnAnims
+139,player_view_pitch_down
+140,player_view_pitch_up
+141,prone_bipod_enable
+142,r_lightGridContrast
+143,r_lightGridEnableTweaks
+144,r_lightGridIntensity
+145,r_watersim_enabled
+146,scr_allies
+147,scr_axis
+148,scr_oldschool
+149,spmode
+150,stopspeed
+151,sv_clientSideBullets
+152,sv_clientSideVehicles
+153,sv_pure
+154,sv_voice
+155,sv_voiceQuality
+156,timescale
+157,ui_allow_classchange
+158,ui_allow_teamchange
+159,ui_allowvote
+160,ui_friendlyfire
+161,ui_hostname
+162,ui_motd
+163,ui_scorelimit
+164,ui_text_endreason
+165,ui_timelimit
+166,vehicle_push_during_mantle
+173,0
+174,11
+175,8
+176,300
+177,128
+178,500
+179,180
+180,40
+181,500
+182,1500
+183,0
+184,100
+185,100
+186,45
+187,0.002 0.002
+188,0.0075 0.0075
+189,0.0075 0.0075
+190,0.08 0.04
+191,1.5
+192,0.02 0.014
+193,0.007 0.007
+194,0
+195,0.002 0.002
+196,0.045 0.025
+197,0.02 0.005
+198,1.5
+199,0.02 0.014
+200,0.25
+201,8
+202,0
+203,8192
+204,ALL
+205,354
+206,6
+207,1
+208,1
+209,1
+210,5.5
+213,1000
+214,0 0 0 0
+215,0.521569 0.278431 0.278431 0
+216,0.690196 0.0705882 0.0509804 1
+217,0.760784 0.780392 0.101961 0
+218,0.25098 0.721569 0.25098 1
+219,0.25098 0.25098 0.25098 0
+220,0
+221,0.501961 0.501961 0.501961 0
+222,0.521569 0.278431 0.278431 0
+223,1 0.313726 0.34902 0
+224,1 0.501961 0 0
+225,0.74902 0.25098 0.25098 1
+226,0.4 0.701961 0.4 0
+227,0.34902 1 1 0
+228,0.25098 0.25098 0.25098 1
+229,0.313726 0.34902 1 0
+230,faction_128_marines
+231,faction_128_nva
+234,MPUI_MARINE_SHORT
+235,MPUI_NVA_SHORT
+236,39
+237,128
+238,1
+239,64
+240,18
+241,60
+242,10
+243,0.1
+244,20
+245,0
+246,1
+247,60
+248,32
+249,39
+250,5
+251,5
+252,5
+253,0
+254,0.7
+255,0
+256,6
+257,4.5
+258,1
+259,1
+260,4.5
+261,1
+262,2
+263,0
+264,500
+265,750
+266,0
+267,500
+268,100
+269,1.7
+270,10
+271,60
+272,2
+273,60
+274,110
+275,0
+276,1
+277,0.5
+278,105
+279,1
+280,0
+281,1.5
+282,0.667
+283,185
+284,4
+285,0
+286,0.5
+287,0.8
+288,1
+289,85
+290,85
+291,1
+292,0.21
+293,1
+294,1.25
+295,0
+296,marines
+297,nva
+298,0
+299,0
+300,100
+301,1
+302,1
+303,1
+304,0
+305,3
+306,1
+307,0
+308,1
+309,1
+310,0
+311,BlackOpsPrivate
+312,Message of the Day
+313,4
+314,MP_HOST_ENDED_GAME
+315,1
+316,1
+419,PLATFORM_HOLD_TO_USE
+420,PLATFORM_HOLD_TO_DROP
+421,PLATFORM_HOLD_TO_PLANT_EXPLOSIVES
+516,MP_HALFTIME
+517,MP_OVERTIME
+518,MP_ROUNDEND
+519,MP_INTERMISSION
+520,MP_SWITCHING_SIDES_CAPS
+521,MP_FRIENDLY_FIRE_WILL_NOT
+522,MP_HOST_ENDED_GAME
+523,MPTIP_TRAINING_ADS
+524,MPTIP_TRAINING_SPRINT
+525,MPTIP_TRAINING_KILLSTREAK_PC
+526,MPTIP_TRAINING_SWITCH_WEAPON_PC
+527,MPTIP_TRAINING_NEW_WEAPON_PC
+528,MPTIP_TRAINING_MINIMAP
+529,MPTIP_TRAINING_STANCE_PC
+530,MPTIP_TRAINING_SKULLS
+531,MPTIP_TRAINING_GRENADES
+532,MPTIP_TRAINING_SMG
+533,MPTIP_TRAINING_RIFLE
+534,MPTIP_TRAINING_SHOTGUN
+535,MPTIP_TRAINING_MACHINE_GUN
+536,MPTIP_TRAINING_SNIPER
+537,MPTIP_TRAINING_EQUIPMENT_PC
+538,MPTIP_TRAINING_PERKS
+539,MPTIP_TRAINING_JUMP
+540,MPTIP_TRAINING_THEATER
+541,MPTIP_TRAINING_SPYPLANE
+542,MPTIP_TRAINING_CAREPACKAGE_PC
+543,MPTIP_TRAINING_ATTACHMENT
+544,MPTIP_TRAINING_KILLSTREAK_UNLOCK
+545,MPTIP_TRAINING_LAUNCHERS
+546,MPTIP_TRAINING_SPYPLANE2_PC
+547,MPTIP_TRAINING_TV_MISSILE_PC
+548,MPTIP_TRAINING_MELEE
+549,MPTIP_TRAINING_CONTROLS_PC
+550,MPTIP_TRAINING_LIGHTWEIGHT
+551,MPTIP_TRAINING_STEADYAIM
+552,MPTIP_TRAINING_PERKS2
+553,MPTIP_TRAINING_MARATHON
+554,MPTIP_TRAINING_GRENADE_COOK
+555,MPTIP_TRAINING_GRENADE_SMOKE
+556,MPTIP_TRAINING_PRONE
+557,MPTIP_TRAINING_OPTIONS
+558,MPTIP_TRAINING_INSIDE
+559,MPTIP_TRAINING_ASSIST
+560,MPTIP_TRAINING_XP_TIP
+561,MPTIP_TRAINING_FOOTSTEPS
+562,MPTIP_TRAINING_SECOND_CHANCE
+563,MPTIP_TRAINING_SECONDARY_WEAPON_PC
+564,MPTIP_TRAINING_TACTICAL
+565,MPTIP_TRAINING_SMG_CLASS
+566,MPTIP_TRAINING_CQB_CLASS
+567,MPTIP_TRAINING_ASSAULT_CLASS
+568,MPTIP_TRAINING_LMG_CLASS
+569,MPTIP_TRAINING_SNIPER_CLASS
+570,MPTIP_TRAINING_HARDLINE
+571,MPTIP_TRAINING_TACTICAL_MASK
+572,MPTIP_TRAINING_SCAVENGER
+573,MPTIP_TRAINING_FLAK_JACKET
+574,MPTIP_TRAINING_DEEP_IMPACT
+575,MPTIP_TRAINING_HACKER
+576,MPTIP_TRAINING_SCOUT
+577,MPTIP_TRAINING_NINJA
+578,MPTIP_TRAINING_SLEIGHT_OF_HAND
+579,MP_EXPLOSIVES_BLOWUP_BY
+580,MP_EXPLOSIVES_RECOVERED_BY
+581,MP_EXPLOSIVES_DROPPED_BY
+582,MP_EXPLOSIVES_PLANTED_BY
+583,MP_EXPLOSIVES_DEFUSED_BY
+584,PLATFORM_HOLD_TO_PLANT_EXPLOSIVES
+585,PLATFORM_HOLD_TO_DEFUSE_EXPLOSIVES
+586,MP_CANT_PLANT_WITHOUT_BOMB
+587,MP_PLANTING_EXPLOSIVE
+588,MP_DEFUSING_EXPLOSIVE
+589,PERKS_LIGHTWEIGHT
+590,PERKS_LIGHTWEIGHT_PRO
+591,PERKS_SCAVENGER
+592,PERKS_SCAVENGER_PRO
+593,PERKS_GHOST
+594,PERKS_GHOST_PRO
+595,PERKS_FLAK_JACKET
+596,PERKS_FLAK_JACKET_PRO
+597,PERKS_HARDLINE
+598,PERKS_HARDLINE_PRO
+599,PERKS_STEADY_AIM
+600,PERKS_STEADY_AIM_PRO
+601,PERKS_SCOUT
+602,PERKS_SCOUT_PRO
+603,PERKS_DEEP_IMPACT
+604,PERKS_DEEP_IMPACT_PRO
+605,PERKS_SLEIGHT_OF_HAND
+606,PERKS_SLEIGHT_OF_HAND_PRO
+607,PERKS_PROFESSIONAL
+608,PERKS_PROFESSIONAL_PRO
+609,PERKS_MARATHON
+610,PERKS_MARATHON_PRO
+611,PERKS_NINJA
+612,PERKS_NINJA_PRO
+613,PERKS_SECOND_CHANCE
+614,PERKS_SECOND_CHANCE_PRO
+615,PERKS_HACKER
+616,PERKS_HACKER_PRO
+617,PERKS_TACTICAL_MASK
+618,PERKS_TACTICAL_MASK_PRO
+619,PERKS_NONE
+620,KILLSTREAK_NULL
+621,KILLSTREAK_RECON
+622,KILLSTREAK_SUPPLY_DROP
+623,KILLSTREAK_RCBOMB
+624,KILLSTREAK_AUTO_TURRET_DROP
+625,KILLSTREAK_AUTO_TURRET
+626,KILLSTREAK_TOW_TURRET_DROP
+627,KILLSTREAK_TOW_TURRET
+628,KILLSTREAK_MORTAR
+629,KILLSTREAK_NAPALM
+630,KILLSTREAK_SATELLITE
+631,KILLSTREAK_HELICOPTER_COMLINK
+632,KILLSTREAK_HELICOPTER_GUNNER
+633,KILLSTREAK_COUNTER_UAV
+634,KILLSTREAK_AIRSTRIKE
+635,KILLSTREAK_HELICOPTER_PLAYER
+636,KILLSTREAK_DOGS
+637,KILLSTREAK_MINIGUN
+638,KILLSTREAK_M220_TOW_DROP
+639,KILLSTREAK_M220_TOW
+640,KILLSTREAK_M202_FLASH
+641,RANK_PLAYER_WAS_PROMOTED_N
+642,RANK_PLAYER_WAS_PROMOTED
+643,RANK_PROMOTED
+644,MP_PLUS
+645,RANK_ROMANI
+646,RANK_ROMANII
+647,RANK_PVT_FULL
+648,RANK_PVT_FULL_N
+649,RANK_PFC_FULL
+650,RANK_PFC_FULL_N
+651,RANK_SPC_FULL
+652,RANK_SPC_FULL_N
+653,RANK_CPL_FULL
+654,RANK_CPL_FULL_N
+655,RANK_SGT_FULL
+656,RANK_SGT_FULL_N
+657,RANK_SSGT_FULL
+658,RANK_SSGT_FULL_N
+659,RANK_SFC_FULL
+660,RANK_SFC_FULL_N
+661,RANK_SGTM_FULL
+662,RANK_SGTM_FULL_N
+663,RANK_LT_FULL
+664,RANK_LT_FULL_N
+665,RANK_CPT_FULL
+666,RANK_CPT_FULL_N
+667,RANK_MAJ_FULL
+668,RANK_MAJ_FULL_N
+669,RANK_LTCOL_FULL
+670,RANK_LTCOL_FULL_N
+671,RANK_COL_FULL
+672,RANK_COL_FULL_N
+673,RANK_BRIGGEN_FULL
+674,RANK_BRIGGEN_FULL_N
+675,RANK_MAJGEN_FULL
+676,RANK_MAJGEN_FULL_N
+677,RANK_LTGEN_FULL
+678,RANK_LTGEN_FULL_N
+679,RANK_GEN_FULL
+680,RANK_COM_FULL
+681,MP_HOST_ENDGAME_RESPONSE
+682,MP_AUTOBALANCE_NOW
+683,MP_AUTOBALANCE_NEXT_ROUND
+684,MP_AUTOBALANCE_SECONDS
+685,MP_CANNOT_LOCKON_TO_TARGET
+686,MP_GUIDED_MISSILE_LOSING_SIGNAL
+687,PLATFORM_PRESS_TO_SKIP
+688,PLATFORM_PRESS_TO_RESPAWN
+689,PLATFORM_PRESS_TO_COPYCAT
+690,MP_KILLSTREAK_N
+691,MP_DESTROYED_HELICOPTER
+692,KILLSTREAK_EARNED_HELICOPTER_COMLINK
+693,KILLSTREAK_HELICOPTER_COMLINK_NOT_AVAILABLE
+694,KILLSTREAK_HELICOPTER_COMLINK_INBOUND
+695,KILLSTREAK_EARNED_AIRSTRIKE
+696,KILLSTREAK_AIRSTRIKE_NOT_AVAILABLE
+697,KILLSTREAK_AIRSTRIKE_INBOUND
+698,KILLSTREAK_AIRSTRIKE_INBOUND_NEAR_YOUR_POSITION
+699,MP_EARNED_NAPALM
+700,KILLSTREAK_NAPALM_NOT_AVAILABLE
+701,MP_WAR_NAPALM_INBOUND
+702,MP_WAR_NAPALM_INBOUND_NEAR_YOUR_POSITION
+703,KILLSTREAK_EARNED_MORTAR
+704,KILLSTREAK_MORTAR_NOT_AVAILABLE
+705,KILLSTREAK_MORTAR_INBOUND
+706,KILLSTREAK_EARNED_RADAR
+707,KILLSTREAK_RADAR_NOT_AVAILABLE
+708,KILLSTREAK_RADAR_INBOUND
+709,KILLSTREAK_EARNED_COUNTERUAV
+710,KILLSTREAK_COUNTERUAV_NOT_AVAILABLE
+711,KILLSTREAK_COUNTERUAV_INBOUND
+712,KILLSTREAK_EARNED_SATELLITE
+713,KILLSTREAK_SATELLITE_NOT_AVAILABLE
+714,KILLSTREAK_SATELLITE_INBOUND
+715,KILLSTREAK_EARNED_RCBOMB
+716,KILLSTREAK_RCBOMB_NOT_AVAILABLE
+717,KILLSTREAK_RCBOMB_INBOUND
+718,MP_MINIGUN
+719,MP_ROCKETS
+720,MP_HELI_LEAVING_BATTLEFIELD
+721,KILLSTREAK_EARNED_HELICOPTER_PLAYER
+722,KILLSTREAK_HELICOPTER_PLAYER_NOT_AVAILABLE
+723,KILLSTREAK_HELICOPTER_PLAYER_INBOUND
+724,KILLSTREAK_EARNED_HELICOPTER_GUNNER
+725,KILLSTREAK_HELICOPTER_GUNNER_NOT_AVAILABLE
+726,KILLSTREAK_HELICOPTER_GUNNER_INBOUND
+727,KILLSTREAK_EARNED_DOGS
+728,KILLSTREAK_DOGS_NOT_AVAILABLE
+729,KILLSTREAK_DOGS_INBOUND
+730,KILLSTREAK_CAPTURING_CRATE
+731,KILLSTREAK_EARNED_SUPPLY_DROP
+732,KILLSTREAK_AIRSPACE_FULL
+733,KILLSTREAK_EARNED_AUTO_TURRET
+734,KILLSTREAK_AUTO_TURRET_NOT_AVAILABLE
+735,KILLSTREAK_EARNED_TOW_TURRET
+736,KILLSTREAK_TOW_TURRET_NOT_AVAILABLE
+737,KILLSTREAK_EARNED_MINIGUN
+738,KILLSTREAK_MINIGUN_NOT_AVAILABLE
+739,KILLSTREAK_MINIGUN_INBOUND
+740,KILLSTREAK_EARNED_M202_FLASH
+741,KILLSTREAK_M202_FLASH_NOT_AVAILABLE
+742,KILLSTREAK_M202_FLASH_INBOUND
+743,KILLSTREAK_EARNED_M220_TOW
+744,KILLSTREAK_M220_TOW_NOT_AVAILABLE
+745,KILLSTREAK_M220_TOW_INBOUND
+746,MENU_POINTS
+747,MP_FIRSTPLACE_NAME
+748,MP_SECONDPLACE_NAME
+749,MP_THIRDPLACE_NAME
+750,MP_WAGER_PLACE_NAME
+751,MP_MATCH_BONUS_IS
+752,MP_CODPOINTS_MATCH_BONUS_IS
+753,MP_WAGER_WINNINGS_ARE
+754,MP_WAGER_SIDEBET_WINNINGS_ARE
+755,MP_WAGER_IN_THE_MONEY
+756,MP_WAGER_TOPWINNERS
+757,MP_WAGER_LOSS_CAPS
+758,MP_WAGER_IN_THE_MONEY_CAPS
+759,MP_INTERMISSION_CAPS
+760,MP_ROUNDEND_CAPS
+761,MP_OVERTIME_CAPS
+762,MP_HALFTIME_CAPS
+763,MP_GAME_OVER_CAPS
+764,MP_DEFEAT_CAPS
+765,MP_VICTORY_CAPS
+766,MP_ROUND_LOSS_CAPS
+767,MP_ROUND_WIN_CAPS
+768,MP_DRAW_CAPS
+769,KILLSTREAK_HELICOPTER_PLAYER_CRATE
+770,KILLSTREAK_DOGS_CRATE
+771,KILLSTREAK_HELICOPTER_GUNNER_CRATE
+772,KILLSTREAK_MINIGUN_CRATE
+773,KILLSTREAK_HELICOPTER_CRATE
+774,KILLSTREAK_SATELLITE_CRATE
+775,KILLSTREAK_NAPALM_CRATE
+776,KILLSTREAK_M202_FLASH_CRATE
+777,KILLSTREAK_AIRSTRIKE_CRATE
+778,KILLSTREAK_TOW_TURRET_CRATE
+779,KILLSTREAK_AUTO_TURRET_CRATE
+780,KILLSTREAK_MORTAR_CRATE
+781,KILLSTREAK_RCBOMB_CRATE
+782,KILLSTREAK_COUNTERU2_CRATE
+783,KILLSTREAK_RADAR_CRATE
+784,KILLSTREAK_AMMO_CRATE
+785,KILLSTREAK_M220_TOW_CRATE
+786,MP_PLAYERS_FORFEITED
+787,MP_TIME_LIMIT_REACHED
+788,MP_ROUND_LIMIT_REACHED
+789,MP_SCORE_LIMIT_REACHED
+790,MP_ENEMIES_ELIMINATED
+791,MP_ROUND_DRAW_CAPS
+792,MP_MATCH_TIE
+793,PLATFORM_COWARDS_WAY_OUT
+794,MPUI_LAST_STAND
+795,MP_CHANGE_CLASS_NEXT_SPAWN
+796,MP_MATCH_STARTING
+797,MP_WAITING_TO_SPAWN_SS
+798,MP_WAITING_TO_SPAWN
+799,MP_SPAWN_NEXT_ROUND
+800,MP_MATCH_STARTING_IN
+801,MP_OPPONENT_FORFEITING_IN
+802,MP_WAITING_FOR_TEAMS
+803,PLATFORM_PRESS_TO_SPAWN
+804,MPUI_CALLSIGN_MAPNAME_E
+805,MPUI_CALLSIGN_MAPNAME_D
+806,MPUI_CALLSIGN_MAPNAME_C
+807,MPUI_CALLSIGN_MAPNAME_B
+808,MPUI_CALLSIGN_MAPNAME_A
+809,MP_NVA_NAME
+810,MP_NVA_FORFEITED
+811,MP_NVA_ELIMINATED
+812,MP_NVA_MISSION_ACCOMPLISHED
+813,MP_NVA_WIN_ROUND
+814,MP_NVA_WIN_MATCH
+815,MP_MARINE_NAME
+816,MP_MARINE_FORFEITED
+817,MP_MARINE_ELIMINATED
+818,MP_MARINE_MISSION_ACCOMPLISHED
+819,MP_MARINE_WIN_ROUND
+820,MP_MARINE_WIN_MATCH
+821,MP_TARGET_DESTROYED
+822,MP_BOMB_DEFUSED
+823,OBJECTIVES_SD_ATTACKER
+824,OBJECTIVES_SD_DEFENDER
+825,OBJECTIVES_SD_ATTACKER_SCORE
+826,OBJECTIVES_SD_DEFENDER_SCORE
+827,OBJECTIVES_SD_ATTACKER_HINT
+828,OBJECTIVES_SD_DEFENDER_HINT
+1538,n\levelNotify
+1539,n\busCmd
+1540,n\musicCmd
+1548,0
+1549,"compass_map_mp_havoc" 5112.000000 3336.000000 -2888.000000 -4664.000000
+1550,"mpintro" 0
+1551,"default_night" 1000
+1553,compass_objpoint_helicopter
+1554,map_airstrike_selector
+1555,map_napalm_selector
+1556,map_mortar_selector
+1569,defaultweapon
+1570,t5_weapon_kiparis_dw_world
+1571,t5_weapon_mac11_world_dw_rh
+1572,t5_weapon_pm63_dw_rh_world
+1573,t5_weapon_skorpion_dw_rh
+1574,t5_weapon_mp5_world
+1575,t5_weapon_skorpion_world
+1576,t5_weapon_mac11_world
+1577,t5_weapon_ak74u_world
+1578,projectile_m203grenade
+1579,t5_weapon_uzi_world
+1580,t5_weapon_pm63_world
+1581,t5_weapon_mpl_world
+1582,t5_weapon_spectre_world
+1583,t5_weapon_kiparis_world
+1584,t5_weapon_m16a1_world
+1585,t5_weapon_enfield_world
+1586,t5_weapon_m14_world
+1587,t5_weapon_famas_world
+1588,t5_weapon_galil_world
+1589,t5_weapon_aug_world
+1590,t5_weapon_fal_world
+1591,t5_weapon_ak47_world
+1592,t5_weapon_commando_world
+1593,t5_weapon_g11_world_mp
+1594,t5_weapon_hs10_dw_rh_world
+1595,t5_weapon_beretta682_world
+1596,t5_weapon_ithaca_world
+1597,t5_weapon_spas_world
+1598,t5_weapon_hs10_world
+1599,t5_weapon_hk21_world
+1600,t5_weapon_rpk_world
+1601,t5_weapon_m60e3_world
+1602,t5_weapon_stoner_world
+1603,t5_weapon_dragunov_world
+1604,t5_weapon_wa2000_world
+1605,t5_weapon_l96a1_world
+1606,t5_weapon_psg1_world
+1607,t5_weapon_asp_world_dw_rh
+1608,t5_weapon_cz75_dw_rh_world
+1609,t5_weapon_1911_rh_world
+1610,t5_weapon_makarov_rh_world
+1611,t5_weapon_coltpython_rh_world
+1612,t5_weapon_asp_world
+1613,t5_weapon_1911_world
+1614,t5_weapon_makarov_world
+1615,t5_weapon_coltpython_world
+1616,t5_weapon_cz75_world
+1617,t5_weapon_law_world
+1618,projectile_at4
+1619,t5_weapon_law_stow
+1620,weapon_rpg7
+1621,projectile_rpg7
+1622,weapon_rpg7_stow
+1623,t5_weapon_strela_world
+1624,t5_weapon_strela_stow
+1625,t5_weapon_ex41_world
+1626,t5_weapon_ballistic_knife_world
+1627,t5_weapon_ballistic_knife_projectile
+1628,t5_weapon_dw_sog_knife_world
+1629,t5_weapon_mp_crossbow_world
+1630,t5_weapon_crossbow_bolt
+1631,t5_weapon_mp_crossbow_stow
+1632,weapon_c4_stow_mp
+1633,weapon_c4_mp
+1634,weapon_c4_mp_detect
+1635,weapon_claymore_no_legs
+1636,weapon_claymore
+1637,weapon_claymore_detect
+1638,weapon_m67_grenade
+1639,projectile_m67fraggrenade
+1640,t5_weapon_wp_grenade
+1641,t5_weapon_camera_spike_player_world
+1642,t5_weapon_camera_spike_world
+1643,t5_weapon_camera_spike_world_detect
+1644,weapon_semtex_grenade
+1645,projectile_semtex_grenade
+1646,weapon_mp_tabun
+1647,weapon_mp_tabun_projectile
+1648,t5_weapon_hatchet
+1649,weapon_m84_flashbang_grenade
+1650,projectile_m84_flashbang_grenade
+1651,t5_weapon_tactical_insertion_stow
+1652,t5_weapon_tactical_insertion_world
+1653,weapon_concussion_grenade
+1654,projectile_concussion_grenade
+1655,t5_weapon_scrambler_stow
+1656,t5_weapon_scrambler_world
+1657,t5_weapon_scrambler_world_detect
+1658,t5_weapon_nightingale_world
+1659,t5_weapon_acoustic_sensor_stow
+1660,t5_weapon_acoustic_sensor_world
+1661,t5_weapon_acoustic_sensor_world_detect
+1662,mp_supplydrop_hq
+1663,t5_weapon_briefcase_bomb_world
+1664,p_glo_bomb_stack
+1665,p_glo_bomb_stack_d
+1666,prop_suitcase_bomb
+1667,mp_flag_neutral
+1668,tag_origin
+1669,dest_glo_barrel_explosive_d0
+1670,fxanim_gp_shirt02_mod
+1671,fxanim_gp_shirt04_mod
+1672,p_glo_rock_moss_large01_havoc
+1673,p_glo_rock_moss_large01
+1674,p_glo_corrugated_metal8x8_holes
+1675,p_glo_rock_moss_large02_dry
+1676,t5_foliage_bush06b
+1677,p_jun_bamboo_fence_medium_burnt
+1678,p_glo_sandbags_green
+1679,p_glo_sandbags_green_lego_end_ripped
+1680,p_glo_sandbags_green_lego_mdl_ripped
+1681,p_jun_bamboo_fence_medium
+1682,vehicle_uaz_50cal_single_dead
+1683,p_glo_crate02_wet
+1684,anim_jun_com_door_wood_handleft
+1685,t5_veh_ultimate_jeep_pristine
+1686,t5_veh_ultimate_jeep_whole
+1687,aircraft_bomb
+1688,german_shepherd
+1689,german_shepherd_black
+1690,test_sphere_silver
+1691,c_usa_sog_mp_head_5
+1692,c_usa_sog_mp_head_4
+1693,c_usa_sog_mp_head_2
+1694,c_usa_sog_mp_head_3
+1695,c_usa_sog_mp_head_1
+1696,c_usa_sog_mp_body_utility
+1697,viewmodel_usa_sog_utility_arms
+1698,c_usa_sog_mp_body_standard
+1699,viewmodel_usa_sog_standard_arms
+1700,c_usa_sog_mp_body_flak
+1701,viewmodel_usa_sog_flak_arms
+1702,c_usa_sog_mp_body_camo
+1703,viewmodel_usa_sog_camo_arms
+1704,c_usa_sog_mp_body_armor
+1705,viewmodel_usa_sog_armor_arms
+1706,c_vtn_nva_mp_head_5
+1707,c_vtn_nva_mp_head_4
+1708,c_vtn_nva_mp_head_2
+1709,c_vtn_nva_mp_head_3
+1710,c_vtn_nva_mp_head_1
+1711,c_vtn_nva_mp_body_utility
+1712,viewmodel_vtn_nva_utility_arms
+1713,c_vtn_nva_mp_body_standard
+1714,viewmodel_vtn_nva_standard_arms
+1715,c_vtn_nva_mp_body_flak
+1716,viewmodel_vtn_nva_flak_arms
+1717,c_vtn_nva_mp_body_camo
+1718,viewmodel_vtn_nva_camo_arms
+1719,c_vtn_nva_mp_body_armor
+1720,viewmodel_vtn_nva_armor_arms
+1721,weapon_parabolic_knife
+1722,t5_weapon_radio_world
+1723,weapon_mp_sticky_grenade
+1724,t5_weapon_camera_head_world_detect
+1725,t5_weapon_tactical_insertion_world_detect
+1726,t5_weapon_camera_head_world
+1727,weapon_rus_molotov_grenade
+1728,p_glo_scavenger_pack
+1729,t5_weapon_ballistic_knife_blade
+1730,t5_weapon_ballistic_knife_blade_retrieve
+1731,t5_veh_helo_hind_killstreak
+1732,projectile_tag
+1733,projectile_hellfire_missile
+1734,vehicle_cobra_helicopter_mp_light
+1735,vehicle_cobra_helicopter_mp_dark
+1736,projectile_cbu97_clusterbomb
+1737,t5_veh_air_b52
+1738,t5_veh_jet_f4_gearup
+1739,projectile_napalm_bomb
+1740,mortar_shell
+1741,weapon_c4
+1742,t5_veh_rcbomb_allies
+1743,t5_veh_rcbomb_axis
+1744,t5_veh_rccontroller_world
+1745,projectile_s5rocket
+1746,t5_veh_helo_hind_killstreak_light
+1747,t5_veh_helo_huey_mp_light
+1748,t5_veh_helo_huey_mp
+1749,t5_veh_jet_u2
+1750,mp_supplydrop_ally
+1751,mp_supplydrop_axis
+1752,mp_supplydrop_boobytrapped
+1753,vehicle_ch46e_mp_light
+1754,vehicle_ch46e_mp_dark
+1755,t5_weapon_supply_drop_world
+1756,t5_weapon_minigun_turret_detect
+1757,projectile_javelin_missile
+1758,t5_weapon_sam_turret_detect
+1759,t5_weapon_minigun_turret
+1760,t5_weapon_minigun_turret_yellow
+1761,t5_weapon_minigun_turret_red
+1762,t5_weapon_sam_turret
+1763,t5_weapon_sam_turret_yellow
+1764,t5_weapon_sam_turret_red
+1765,t5_weapon_carry_minigun_world
+1766,t5_weapon_m202_world
+1767,defaultactor
+2081,env/fire/fx_fire_player_torso_mp
+2082,env/fire/fx_fire_player_sm_mp
+2083,env/fire/fx_fire_player_md_mp
+2084,env/fire/fx_fire_player_sm_smk_2sec
+2085,vehicle/light/fx_huey_exterior_lights_red_mp
+2086,bio/insects/fx_insects_ambient
+2087,maps/creek/fx_insect_swarm
+2088,maps/creek/fx_insect_swarm_lg
+2089,bio/insects/fx_insects_dragonflies_ambient
+2090,bio/insects/fx_insects_swarm_md_light
+2091,env/foliage/fx_leaves_falling_lite
+2092,maps/mp_maps/fx_mp_sand_windy_heavy_sm_slow
+2093,env/fire/fx_fire_md
+2094,env/fire/fx_fire_sm
+2095,env/fire/fx_fire_column_creep_xsm
+2096,env/fire/fx_fire_sm_smolder
+2097,env/fire/fx_fire_md_smolder
+2098,env/fire/fx_fire_column_xsm_thin
+2099,env/fire/fx_fire_column_sm_thin
+2100,env/fire/fx_fire_line_xsm_thin
+2101,env/fire/fx_fire_line_sm_thin
+2102,env/smoke/fx_smk_plume_lg_white_slow
+2103,env/smoke/fx_smk_smolder_xsm_wht_mp
+2104,maps/mp_maps/fx_mp_fog_low_jungle
+2105,maps/mp_maps/fx_mp_fog_large_slow
+2106,env/water/fx_water_drip_light_short
+2107,maps/creek/fx_water_wake_creek_flow
+2108,env/water/fx_water_wake_creek
+2109,maps/creek/fx_water_splash_creek_rocks
+2110,maps/creek/fx_water_fall_mist
+2111,env/light/fx_light_godray_lrg
+2112,env/light/fx_light_godray_overcast_sm
+2113,weapon/satchel/fx_explosion_satchel_generic
+2114,bio/player/fx_player_water_splash_impact
+2115,bio/player/fx_footstep_dust
+2116,bio/player/fx_footstep_sand
+2117,bio/player/fx_footstep_mud
+2118,bio/player/fx_footstep_water
+2119,weapon/claymore/fx_claymore_laser
+2120,weapon/grenade/fx_spark_disabled_weapon
+2121,explosions/fx_exp_equipment
+2122,weapon/crossbow/fx_trail_crossbow_blink_red_os
+2123,misc/fx_equip_light_red
+2124,misc/fx_equip_light_green
+2125,misc/fx_equip_tac_insert_light_grn
+2126,misc/fx_equip_tac_insert_light_red
+2127,misc/fx_flare_tac_dest_mp
+2128,weapon/crossbow/fx_trail_crossbow_blink_grn_os
+2129,weapon/muzzleflashes/fx_pilot_light
+2130,explosions/fx_exp_tanker
+2131,vehicle/treadfx/fx_heli_dust_default
+2132,vehicle/treadfx/fx_heli_water_spray
+2133,vehicle/vexplosion/fx_hind_chaff
+2134,vehicle/vexplosion/fx_heli_chaff
+2135,vehicle/light/fx_chinook_exterior_lights_grn_mp
+2136,vehicle/light/fx_chinook_exterior_lights_red_mp
+2137,vehicle/light/fx_cobra_exterior_lights_red_mp
+2138,vehicle/light/fx_hind_exterior_lights_grn_mp
+2139,vehicle/light/fx_hind_exterior_lights_red_mp
+2140,vehicle/light/fx_huey_exterior_lights_grn_mp
+2141,vehicle/vexplosion/fx_vexplode_helicopter_exp_mp
+2142,vehicle/vexplosion/fx_vexplode_heli_killstreak_exp_sm
+2143,explosions/fx_exp_aerial
+2144,trail/fx_trail_heli_killstreak_engine_smoke_33
+2145,trail/fx_trail_heli_killstreak_engine_smoke_66
+2146,trail/fx_trail_heli_killstreak_tail_smoke
+2147,trail/fx_trail_heli_black_smoke
+2148,trail/fx_trail_heli_killstreak_engine_smoke
+2149,vehicle/props/fx_cobra_rotor_main_run_mp
+2150,vehicle/props/fx_cobra_rotor_small_run_mp
+2151,vehicle/props/fx_huey_small_blade_dmg
+2152,trail/fx_geotrail_jet_contrail
+2153,vehicle/exhaust/fx_exhaust_jet_afterburner
+2154,weapon/bombing_run/fx_mp_bombing_run_bomb
+2155,vehicle/exhaust/fx_exhaust_b52_bomber
+2156,weapon/napalm/fx_napalm_drop_mp
+2157,vehicle/treadfx/fx_treadfx_rcbomb_dust
+2158,vehicle/treadfx/fx_treadfx_rcbomb_dust_drift
+2159,vehicle/treadfx/fx_treadfx_rcbomb_dust_peel
+2160,vehicle/treadfx/fx_treadfx_rcbomb_dust_first_person
+2161,vehicle/treadfx/fx_treadfx_rcbomb_dust_reverse
+2162,vehicle/treadfx/fx_treadfx_rcbomb_dust_trail
+2163,vehicle/treadfx/fx_treadfx_rcbomb_dust_slow
+2164,vehicle/treadfx/fx_treadfx_rcbomb_concrete
+2165,vehicle/treadfx/fx_treadfx_rcbomb_concrete_drift
+2166,vehicle/treadfx/fx_treadfx_rcbomb_concrete_peel
+2167,vehicle/treadfx/fx_treadfx_rcbomb_concrete_first_person
+2168,vehicle/treadfx/fx_treadfx_rcbomb_concrete_reverse
+2169,vehicle/treadfx/fx_treadfx_rcbomb_concrete_trail
+2170,vehicle/treadfx/fx_treadfx_rcbomb_concrete_slow
+2171,vehicle/treadfx/fx_treadfx_rcbomb_snow
+2172,vehicle/treadfx/fx_treadfx_rcbomb_snow_drift
+2173,vehicle/treadfx/fx_treadfx_rcbomb_snow_peel
+2174,vehicle/treadfx/fx_treadfx_rcbomb_snow_first_person
+2175,vehicle/treadfx/fx_treadfx_rcbomb_snow_reverse
+2176,vehicle/treadfx/fx_treadfx_rcbomb_snow_trail
+2177,vehicle/treadfx/fx_treadfx_rcbomb_snow_slow
+2178,weapon/grenade/fx_spark_disabled_rc_car
+2179,vehicle/light/fx_rcbomb_blinky_light
+2180,vehicle/light/fx_rcbomb_solid_light
+2181,vehicle/light/fx_rcbomb_light_green_os
+2182,vehicle/light/fx_rcbomb_light_red_os
+2183,vehicle/treadfx/fx_treadfx_dust
+2184,maps/mp_maps/fx_mp_exp_rc_bomb
+2185,vehicle/treadfx/fx_heli_dust_concrete
+2186,vehicle/treadfx/fx_heli_snow_spray
+2187,vehicle/exhaust/fx_exhaust_huey_engine
+2188,vehicle/props/fx_huey_main_blade_full
+2189,vehicle/props/fx_huey_small_blade_full
+2190,vehicle/props/fx_hind_main_blade_full
+2191,vehicle/props/fx_hind_small_blade_full
+2192,vehicle/light/fx_cobra_interior_blinking_light
+2193,vehicle/light/fx_heli_hind_interior_red_dlight
+2194,vehicle/light/fx_heli_interior_red_dlight
+2195,vehicle/light/fx_heli_interior_green_dlight
+2196,vehicle/treadfx/fx_heli_clouds_chopper_gunner
+2197,misc/fx_equip_sr71_contrail
+2198,misc/fx_equip_sr71_sky_glint
+2199,vehicle/exhaust/fx_exhaust_u2_spyplane_afterburner
+2200,trail/fx_trail_u2_plane_damage_mp
+2201,vehicle/vexplosion/fx_vexplode_u2_exp_mp
+2202,env/smoke/fx_smoke_supply_drop_blue_mp
+2203,explosions/fx_grenadeexp_default
+2204,vehicle/props/fx_seaknight_main_blade_full
+2205,vehicle/props/fx_seaknight_rear_blade_full
+2206,weapon/grenade/fx_spark_disabled_weapon_lg
+2207,explosions/fx_exp_equipment_lg
+2208,weapon/grenade/fx_nightingale_grenade_mp
+2209,maps/mp_maps/fx_mp_exp_bomb
+2533,dog_bite
+2534,default
+2535,concussion_grenade_mp
+2536,tabun_gas_mp
+2537,tabun_gas_nokick_mp
+2538,flashbang
+2539,frag_grenade_mp
+2540,damage_mp
+2541,mortarblast_enemy
+2548,callvote
+2549,muteplayer
+2550,endofgame
+2551,menu_aar_unlocks_weapons
+2552,menu_aar_summary
+2553,scoreboard
+2554,team_marinesopfor
+2555,class_marines
+2556,changeclass
+2557,initteam_marines
+2558,class_opfor
+2559,class
+2560,initteam_opfor
+2561,changeclass_wager
+2562,changeclass_custom
+2563,changeclass_barebones
+2564,sidebet
+2565,sidebet_player
+2566,endgameupdate
+2581,composite_emblem_team_axis
+2582,composite_emblem_team_allies
+2583,faction_128_marines
+2584,faction_128_nva
+2585,white
+2586,black
+2587,waypoint_bomb
+2588,hud_suitcase_bomb
+2589,waypoint_target
+2590,waypoint_target_a
+2591,waypoint_target_b
+2592,waypoint_defend
+2593,waypoint_defend_a
+2594,waypoint_defend_b
+2595,waypoint_defuse
+2596,waypoint_defuse_a
+2597,waypoint_defuse_b
+2598,compass_waypoint_target
+2599,compass_waypoint_target_a
+2600,compass_waypoint_target_b
+2601,compass_waypoint_defend
+2602,compass_waypoint_defend_a
+2603,compass_waypoint_defend_b
+2604,compass_waypoint_defuse
+2605,compass_waypoint_defuse_a
+2606,compass_waypoint_defuse_b
+2607,perk_lightweight
+2608,perk_lightweight_pro
+2609,perk_scavenger
+2610,perk_scavenger_pro
+2611,perk_ghost
+2612,perk_ghost_pro
+2613,perk_flak_jacket
+2614,perk_flak_jacket_pro
+2615,perk_hardline
+2616,perk_hardline_pro
+2617,perk_steady_aim
+2618,perk_steady_aim_pro
+2619,perk_scout
+2620,perk_scout_pro
+2621,perk_deep_impact
+2622,perk_deep_impact_pro
+2623,perk_sleight_of_hand
+2624,perk_sleight_of_hand_pro
+2625,perk_professional
+2626,perk_professional_pro
+2627,perk_marathon
+2628,perk_marathon_pro
+2629,perk_ninja
+2630,perk_ninja_pro
+2631,perk_second_chance
+2632,perk_second_chance_pro
+2633,perk_hacker
+2634,perk_hacker_pro
+2635,perk_tactical_mask
+2636,perk_tactical_mask_pro
+2637,perk_null
+2638,killstreak_null
+2639,killstreak_null_drop
+2640,hud_icon_u2_spyplane
+2641,hud_icon_u2_spyplane_drop
+2642,hud_supply_drop
+2643,hud_supply_drop_drop
+2644,hud_icon_rcbomb
+2645,hud_icon_rcbomb_drop
+2646,hud_ks_auto_turret_marker
+2647,hud_ks_auto_turret_marker_drop
+2648,hud_ks_auto_turret
+2649,hud_ks_auto_turret_drop
+2650,hud_ks_sam_turret_marker
+2651,hud_ks_sam_turret_marker_drop
+2652,hud_ks_sam_turret
+2653,hud_ks_sam_turret_drop
+2654,hud_mortarshell
+2655,hud_mortarshell_drop
+2656,hud_icon_air_napalm
+2657,hud_icon_air_napalm_drop
+2658,hud_ks_spy_sat
+2659,hud_ks_spy_sat_drop
+2660,hud_ai_helicopter
+2661,hud_ai_helicopter_drop
+2662,hud_heli_gunner
+2663,hud_heli_gunner_drop
+2664,hud_icon_counter_uav
+2665,hud_icon_counter_uav_drop
+2666,hud_icon_air_airstrike
+2667,hud_icon_air_airstrike_drop
+2668,hud_player_helicopter
+2669,hud_player_helicopter_drop
+2670,compass_objpoint_dogs
+2671,compass_objpoint_dogs_drop
+2672,hud_ks_minigun
+2673,hud_ks_minigun_drop
+2674,hud_ks_tv_guided_marker
+2675,hud_ks_tv_guided_marker_drop
+2676,hud_ks_tv_guided_missile
+2677,hud_ks_tv_guided_missile_drop
+2678,hud_ks_m202
+2679,hud_ks_m202_drop
+2680,waypoint_bombsquad
+2681,waypoint_second_chance
+2682,rank_prvt
+2683,rank_pfc
+2684,rank_spc
+2685,rank_cpl
+2686,rank_sgt
+2687,rank_ssgt
+2688,rank_sfc
+2689,rank_sgtm
+2690,rank_lt
+2691,rank_cpt
+2692,rank_maj
+2693,rank_ltcol
+2694,rank_col
+2695,rank_briggen
+2696,rank_majgen
+2697,rank_ltgen
+2698,rank_gen
+2699,rank_com
+2700,rank_prestige01
+2701,rank_prestige02
+2702,rank_prestige03
+2703,rank_prestige04
+2704,rank_prestige05
+2705,rank_prestige06
+2706,rank_prestige07
+2707,rank_prestige08
+2708,rank_prestige09
+2709,rank_prestige10
+2710,rank_prestige11
+2711,rank_prestige12
+2712,rank_prestige13
+2713,rank_prestige14
+2714,rank_prestige15
+2715,progress_bar_bg
+2716,progress_bar_fg
+2717,progress_bar_fill
+2718,score_bar_bg
+2719,score_bar_allies
+2720,score_bar_opfor
+2721,mpflag_american
+2722,mpflag_russian
+2723,mpflag_spectator
+2724,hud_scavenger_pickup
+2725,tow_overlay
+2726,tow_filter_overlay
+2727,tow_filter_overlay_no_signal
+2728,specialty_copycat
+2729,headicon_dead
+2730,damage_feedback
+2731,damage_feedback_j
+2732,overlay_low_health
+2733,objpoint_default
+2734,hud_hind_cannon01
+2735,hud_hind_rocket
+2736,hud_hind_rocket_loading
+2737,hud_hind_rocket_loading_fill
+2738,hud_hind_rocket_border_small
+2739,compass_supply_drop_black
+2740,compass_supply_drop_green
+2741,compass_supply_drop_red
+2742,waypoint_recon_artillery_strike
+2743,hud_ammo_refill
+2744,hud_ammo_refill_drop
+2745,compass_waypoint_bomb
+2836,1 defaultweapon_mp
+2837,2 kiparisdw_mp 1
+2838,4 mac11dw_mp 1
+2839,6 pm63dw_mp 1
+2840,8 skorpiondw_mp 1
+2841,10 mp5k_mp 23
+2842,34 skorpion_mp 11
+2843,46 mac11_mp 35
+2844,82 ak74u_mp 96
+2845,179 uzi_mp 47
+2846,227 pm63_mp 5
+2847,233 mpl_mp 47
+2848,281 spectre_mp 47
+2849,329 kiparis_mp 47
+2850,377 m16_mp 122
+2851,500 enfield_mp 122
+2852,623 m14_mp 102
+2853,726 famas_mp 122
+2854,849 galil_mp 122
+2855,972 aug_mp 122
+2856,1095 fnfal_mp 122
+2857,1218 ak47_mp 122
+2858,1341 commando_mp 122
+2859,1464 g11_mp 2
+2860,1467 hs10dw_mp 1
+2861,1469 rottweil72_mp
+2862,1470 ithaca_mp 1
+2863,1472 spas_mp 1
+2864,1474 hs10_mp
+2865,1475 hk21_mp 9
+2866,1485 rpk_mp 14
+2867,1500 m60_mp 19
+2868,1520 stoner63_mp 9
+2869,1530 dragunov_mp 15
+2870,1546 wa2000_mp 15
+2871,1562 l96a1_mp 15
+2872,1578 psg1_mp 15
+2873,1594 aspdw_mp 1
+2874,1596 cz75dw_mp 1
+2875,1598 m1911dw_mp 1
+2876,1600 makarovdw_mp 1
+2877,1602 pythondw_mp 1
+2878,1604 asp_mp
+2879,1605 m1911_mp 7
+2880,1613 makarov_mp 7
+2881,1621 python_mp 3
+2882,1625 cz75_mp 11
+2883,1637 m72_law_mp
+2884,1638 rpg_mp
+2885,1639 strela_mp
+2886,1640 china_lake_mp
+2887,1641 knife_ballistic_mp
+2888,1642 crossbow_explosive_mp
+2889,1643 satchel_charge_mp
+2890,1644 claymore_mp
+2891,1645 frag_grenade_mp
+2892,1646 willy_pete_mp
+2893,1647 camera_spike_mp
+2894,1648 sticky_grenade_mp
+2895,1649 tabun_gas_mp
+2896,1650 hatchet_mp
+2897,1651 flash_grenade_mp
+2898,1652 tactical_insertion_mp
+2899,1653 concussion_grenade_mp
+2900,1654 scrambler_mp
+2901,1655 nightingale_mp
+2902,1656 acoustic_sensor_mp
+2903,1657 syrette_mp
+2904,1658 destructible_car_mp
+2905,1659 explodable_barrel_mp
+2906,1660 dog_bite_mp
+2907,1661 knife_mp
+2908,1662 dogs_mp
+2909,1663 explosive_bolt_mp
+2910,1664 napalmblob_mp
+2911,1665 scavenger_item_mp
+2912,1666 tabun_tiny_mp
+2913,1667 tabun_small_mp
+2914,1668 tabun_medium_mp
+2915,1669 tabun_large_mp
+2916,1670 tabun_center_mp
+2917,1671 smoke_center_mp
+2918,1672 briefcase_bomb_mp
+2919,1673 briefcase_bomb_defuse_mp
+2920,1674 cobra_20mm_mp
+2921,1675 cobra_20mm_comlink_mp
+2922,1676 helicopter_comlink_mp
+2923,1677 airstrike_mp
+2924,1678 napalmground_lg_mp
+2925,1679 napalmground_sm_mp
+2926,1680 napalm_mp
+2927,1681 mortar_mp
+2928,1682 radar_mp
+2929,1683 counteruav_mp
+2930,1684 radardirection_mp
+2931,1685 rc_car_weapon_mp
+2932,1686 rcbomb_mp
+2933,1687 hind_minigun_pilot_mp
+2934,1688 hind_minigun_pilot_2_mp
+2935,1689 hind_minigun_pilot_firstperson_mp
+2936,1690 hind_rockets_mp
+2937,1691 hind_rockets_firstperson_mp
+2938,1692 huey_minigun_gunner_mp
+2939,1693 helicopter_player_firstperson_mp
+2940,1694 helicopter_gunner_mp
+2941,1695 supplydrop_mp
+2942,1696 auto_gun_turret_mp
+2943,1697 tow_turret_mp
+2944,1698 autoturret_mp
+2945,1699 turret_drop_mp
+2946,1700 auto_tow_mp
+2947,1701 tow_turret_drop_mp
+2948,1702 minigun_mp
+2949,1703 m202_flash_mp
+2950,1704 m220_tow_mp
+2951,1705 m220_tow_drop_mp
+3092,hud_status_dead
+3093,hud_status_connecting
+3100,faction_128_marines
+3101,faction_128_nva
+3147,75dffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffffffffffffffffffffffffff755fffffffffffffffffffffffff3
+3148,defaultvehicle_mp
+3149,heli_ai_mp
+3150,rc_car_medium_mp
+3151,heli_player_controlled_mp
+3152,heli_gunner_mp
+3153,heli_player_controlled_firstperson_mp
+3154,heli_supplydrop_mp
+3180,dest_glo_barrel_explosive
+3181,veh_jeep_destructible_mp

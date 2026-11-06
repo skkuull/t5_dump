@@ -1,0 +1,6 @@
+a0,b1,c2,d3,e4,f5,g6,h7,i8,j9,k10,l11,m12,n13,o14,p15,q16
+1,1,ch_zm_p_quickrevive,ch_zm_p_quickrevive,100,0,1,ch_zm_p_quickrevive_1,CH_ZM_P_QUICKREVIVE_NAME_1,CH_ZM_P_QUICKREVIVE_DESC_1,2500,,specialty_quickrevive,,,1,ch_zm_p_quickrevive_1
+2,2,ch_zm_p_speedcola,ch_zm_p_speedcola,3000,0,1,ch_zm_p_speedcola_1,CH_ZM_P_SPEEDCOLA_NAME_1,CH_ZM_P_SPEEDCOLA_DESC_1,2500,,specialty_fastreload,,,1,ch_zm_p_speedcola_1
+3,3,ch_zm_p_juggernaut,ch_zm_p_juggernaut,6000,0,1,ch_zm_p_juggernaut_1,CH_ZM_P_JUGGERNAUT_NAME_1,CH_ZM_P_JUGGERNAUT_DESC_1,2500,,specialty_armorvest,,,1,ch_zm_p_juggernaut_1
+4,4,ch_zm_p_stoppingpower,ch_zm_p_stoppingpower,5000,0,1,ch_zm_p_stoppingpower_1,CH_ZM_P_STOPPINGPOWER_NAME_1,CH_ZM_P_STOPPINGPOWER_DESC_1,2500,,specialty_bulletdamage,,,1,ch_zm_p_stoppingpower_1
+5,5,ch_zm_p_bandoleer,ch_zm_p_bandoleer,10000,0,1,ch_zm_p_bandoleer_1,CH_ZM_P_BANDOLEER_NAME_1,CH_ZM_P_BANDOLEER_DESC_1,2500,,specialty_extraammo,,,1,ch_zm_p_bandoleer_1

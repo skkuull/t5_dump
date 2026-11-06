@@ -1,0 +1,13 @@
+{
+"suncolor" "0.996078 0.992157 0.980392"
+"sunlight" "16"
+"sundirection" "10.7 -244.3 0"
+"skyboxmodel" "skybox_mp_hotel"
+"classname" "worldspawn"
+"newsun" "1"
+"ambientintensity" "0.3"
+"sunshadowintensity" "10"
+"_sunshadowcolor" "0.843137 0.92549 0.984314"
+"_ambientcolor" "0.792157 0.862745 0.968627"
+"exposure" "0.7"
+}

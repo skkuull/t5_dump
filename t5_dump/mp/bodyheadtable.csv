@@ -1,0 +1,49 @@
+a0,b1,c2,d3,e4,f5,g6,h7,i8,j9,k10
+ ,factions,none,usa_sog,vtn_nva,usa_cia,rus_spet,usa_ciawin,rus_spetwin,cub_rebels,cub_tropas
+0,body,armor_null,,,,,,,,
+1,body,standard_mp,c_usa_sog_mp_body_standard,c_vtn_nva_mp_body_standard,c_usa_cia_mp_body_standard,c_rus_spet_mp_body_standard,c_usa_ciawin_mp_body_standard,c_rus_spetwin_mp_body_standard,c_cub_rebels_mp_body_standard,c_cub_tropas_mp_body_standard
+2,body,utility_mp,c_usa_sog_mp_body_utility,c_vtn_nva_mp_body_utility,c_usa_cia_mp_body_utility,c_rus_spet_mp_body_utility,c_usa_ciawin_mp_body_utility,c_rus_spetwin_mp_body_utility,c_cub_rebels_mp_body_utility,c_cub_tropas_mp_body_utility
+3,body,hardened_mp,c_usa_sog_mp_body_flak,c_vtn_nva_mp_body_flak,c_usa_cia_mp_body_flak,c_rus_spet_mp_body_flak,c_usa_ciawin_mp_body_flak,c_rus_spetwin_mp_body_flak,c_cub_rebels_mp_body_flak,c_cub_tropas_mp_body_flak
+4,body,camo_mp,c_usa_sog_mp_body_camo,c_vtn_nva_mp_body_camo,c_usa_cia_mp_body_camo,c_rus_spet_mp_body_camo,c_usa_ciawin_mp_body_camo,c_rus_spetwin_mp_body_camo,c_cub_rebels_mp_body_camo,c_cub_tropas_mp_body_camo
+5,body,ordnance_disposal_mp,c_usa_sog_mp_body_armor,c_vtn_nva_mp_body_armor,c_usa_cia_mp_body_armor,c_rus_spet_mp_body_armor,c_usa_ciawin_mp_body_armor,c_rus_spetwin_mp_body_armor,c_cub_rebels_mp_body_armor,c_cub_tropas_mp_body_armor
+6,body,body_default_mp,c_usa_sog_mp_body_standard,c_vtn_nva_mp_body_standard,c_usa_cia_mp_body_standard,c_rus_spet_mp_body_standard,c_usa_ciawin_mp_body_standard,c_rus_spetwin_mp_body_standard,c_cub_rebels_mp_body_standard,c_cub_tropas_mp_body_standard
+7,head_naked,standard_mp,c_usa_sog_mp_head_4,c_vtn_nva_mp_head_4,c_usa_cia_mp_head_4,c_rus_spet_mp_head_4,c_usa_ciawin_mp_head_4,c_rus_spetwin_mp_head_4,c_cub_rebels_mp_head_4,c_cub_tropas_mp_head_4
+8,head_naked,utility_mp,c_usa_sog_mp_head_5,c_vtn_nva_mp_head_5,c_usa_cia_mp_head_5,c_rus_spet_mp_head_5,c_usa_ciawin_mp_head_5,c_rus_spetwin_mp_head_5,c_cub_rebels_mp_head_5,c_cub_tropas_mp_head_5
+9,head_naked,hardened_mp,c_usa_sog_mp_head_3,c_vtn_nva_mp_head_3,c_usa_cia_mp_head_3,c_rus_spet_mp_head_3,c_usa_ciawin_mp_head_3,c_rus_spetwin_mp_head_3,c_cub_rebels_mp_head_3,c_cub_tropas_mp_head_3
+10,head_naked,camo_mp,c_usa_sog_mp_head_2,c_vtn_nva_mp_head_2,c_usa_cia_mp_head_2,c_rus_spet_mp_head_2,c_usa_ciawin_mp_head_2,c_rus_spetwin_mp_head_2,c_cub_rebels_mp_head_2,c_cub_tropas_mp_head_2
+11,head_naked,ordnance_disposal_mp,c_usa_sog_mp_head_1,c_vtn_nva_mp_head_1,c_usa_cia_mp_head_1,c_rus_spet_mp_head_1,c_usa_ciawin_mp_head_1,c_rus_spetwin_mp_head_1,c_cub_rebels_mp_head_1,c_cub_tropas_mp_head_1
+12,head_naked,body_default_mp,c_usa_sog_mp_head_4,c_vtn_nva_mp_head_4,c_usa_cia_mp_head_4,c_rus_spet_mp_head_4,c_usa_ciawin_mp_head_4,c_rus_spetwin_mp_head_4,c_cub_rebels_mp_head_4,c_cub_tropas_mp_head_4
+13,pattern,PATTERN_0,mtl_c_gen_facepaint_0,,clean,,,,,
+14,pattern,PATTERN_1,mtl_c_gen_facepaint_1,,stalker,,,,,
+15,pattern,PATTERN_2,mtl_c_gen_facepaint_2,,crom,,,,,
+16,pattern,PATTERN_3,mtl_c_gen_facepaint_3,,highlander,,,,,
+17,pattern,PATTERN_17,mtl_c_gen_facepaint_17,,sidewinder,,,,,
+18,pattern,PATTERN_19,mtl_c_gen_facepaint_19,,mantis,,,,,
+19,pattern,PATTERN_5,mtl_c_gen_facepaint_5,,militia,,,,,
+20,pattern,PATTERN_6,mtl_c_gen_facepaint_6,,apache,,,,,
+21,pattern,PATTERN_20,mtl_c_gen_facepaint_20,,sandman,,,,,
+22,pattern,PATTERN_18,mtl_c_gen_facepaint_18,,zulu,,,,,
+23,pattern,PATTERN_10,mtl_c_gen_facepaint_10,,blitz,,,,,
+24,pattern,PATTERN_11,mtl_c_gen_facepaint_11,,commando,,,,,
+25,pattern,PATTERN_12,mtl_c_gen_facepaint_12,,tundra,,,,,
+26,pattern,PATTERN_13,mtl_c_gen_facepaint_13,,banshee,,,,,
+27,pattern,PATTERN_14,mtl_c_gen_facepaint_14,,dutch,,,,,
+28,pattern,PATTERN_15,mtl_c_gen_facepaint_15,,ranger,,,,,
+29,pattern,PATTERN_16,mtl_c_gen_facepaint_16,,smoke,,,,,
+30,pattern,PATTERN_7,mtl_c_gen_facepaint_7,,black_widow,,,,,
+31,pattern,PATTERN_9,mtl_c_gen_facepaint_9,,death,,,,,
+32,pattern,PATTERN_4,mtl_c_gen_facepaint_4,,reaper,,,,,
+33,pattern,PATTERN_8,mtl_c_gen_facepaint_8,,jester,,,,,
+34,pattern,PATTERN_21,mtl_c_gen_facepaint_21,,joe-01,,,,,
+35,pattern,PATTERN_22,mtl_c_gen_facepaint_22,,joe-02,,,,,
+36,pattern,PATTERN_23,mtl_c_gen_facepaint_23,,joe-03,,,,,
+37,pattern,PATTERN_24,mtl_c_gen_facepaint_24,,joe-04,,,,,
+38,pattern_color,PATTERN_COLOR_0,255 255 255,,,,,,,
+39,pattern_color,PATTERN_COLOR_1,255 0 0,,,,,,,
+40,pattern_color,PATTERN_COLOR_2,0 255 0,,,,,,,
+41,pattern_color,PATTERN_COLOR_3,0 0 255,,,,,,,
+42,pattern_color,PATTERN_COLOR_4,255 255 0,,,,,,,
+43,pattern_color,PATTERN_COLOR_5,255 0 255,,,,,,,
+44,pattern_color,PATTERN_COLOR_6,0 255 255,,,,,,,
+45,pattern_color,PATTERN_COLOR_7,0 0 0,,,,,,,
+46,pattern_color,PATTERN_COLOR_8,38 59 79,,,,,,,
