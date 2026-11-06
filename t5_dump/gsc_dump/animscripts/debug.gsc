@@ -202,7 +202,11 @@ drawDebugInfo(debugLevel)
 	}
 
 	// weapon info
-	drawDebugEntText( self.primaryweapon + " : " + self.secondaryweapon + " : " + self.sidearm + " (" + self.weapon + ")", self, level.color_debug["grey"], "Brain" );
+	
+	if ( IsDefined(self.primaryweapon) && IsDefined(self.secondaryweapon) && IsDefined(self.sidearm) && IsDefined(self.weapon) )
+	{
+		drawDebugEntText( self.primaryweapon + " : " + self.secondaryweapon + " : " + self.sidearm + " (" + self.weapon + ")", self, level.color_debug["grey"], "Brain" );
+	}
 
 	// state info
 	for( i=0; i < self.debugInfo.states.size; i++ )
